@@ -39,6 +39,11 @@
     });
     apply((location.hash || '#all').slice(1), false);
     var printBtn = resume.querySelector('[data-print]');
-    if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+    if (printBtn) printBtn.addEventListener('click', function () {
+      // A field has its own one-click PDF; the Everything view prints this page.
+      var track = resume.getAttribute('data-filter');
+      if (track === 'all') window.print();
+      else location.href = '/assets/resumes/mark-eschbach-' + track + '.pdf';
+    });
   }
 })();

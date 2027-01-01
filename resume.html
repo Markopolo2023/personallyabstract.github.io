@@ -39,14 +39,14 @@ hide_title: true
     {%- endfor %}
   </div>
 
-  <section class="resume-picks no-print" aria-labelledby="picks-h">
-    <h2 id="picks-h" class="small-head">Tailored versions, each with its own PDF</h2>
+  <details class="resume-picks no-print">
+    <summary>Printable PDFs</summary>
     <ul>
       {%- for t in r.resumes %}
-      <li><a href="{{ '/resume/' | append: t.id | append: '/' | relative_url }}">{{ t.headline }}</a></li>
+      <li><a href="{{ '/resume/' | append: t.id | append: '/' | relative_url }}">{{ t.label }}</a> <a class="pdf" href="{{ '/assets/resumes/mark-eschbach-' | append: t.id | append: '.pdf' | relative_url }}" aria-label="{{ t.label }} PDF">PDF</a></li>
       {%- endfor %}
     </ul>
-  </section>
+  </details>
 
   <div class="resume-grid">
     <div>
