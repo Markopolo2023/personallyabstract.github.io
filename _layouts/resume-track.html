@@ -1,0 +1,118 @@
+---
+layout: default
+---
+{%- assign r = site.data.resume -%}
+{%- assign id = page.resume -%}
+{%- assign t = r.resumes | where: "id", id | first -%}
+<div class="wrap page">
+<article class="resume-doc">
+  <header class="resume-top">
+    <div>
+      <p class="eyebrow no-print"><a href="/resume/">Résumé</a> · {{ t.label }}</p>
+      <h1>Mark D. Eschbach II</h1>
+      <p class="resume-title">{{ t.headline }}</p>
+      <ul class="contact-row">
+        <li>Champaign, IL</li>
+        <li><a href="tel:+13314422012">{{ site.author.phone }}</a></li>
+        <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+        <li><a href="{{ site.url }}">personallyabstract.org</a></li>
+        <li><a href="{{ site.author.github }}">{{ site.author.github | remove: "https://" }}</a></li>
+        <li><a href="{{ site.author.linkedin }}">{{ site.author.linkedin | remove: "https://www." }}</a></li>
+      </ul>
+    </div>
+    <div class="no-print"><a class="btn btn-ghost" href="{{ '/assets/resumes/mark-eschbach-' | append: id | append: '.pdf' | relative_url }}" download>Download PDF</a></div>
+  </header>
+  {%- for s in t.section_order %}
+  {%- case s %}
+  {%- when "summary" %}
+  <section class="r-section"><h2>Summary</h2><p class="summary">{{ t.summary }}</p></section>
+
+  {%- when "highlights" %}
+  <div class="highlights no-print r-section">
+    {%- for h in r.highlights %}{% if h.tracks contains id %}
+    <div class="highlight"><strong>{{ h.value }}</strong><span>{{ h.label }}</span></div>
+    {%- endif %}{% endfor %}
+  </div>
+
+  {%- when "experience" %}
+  <section class="r-section"><h2>Experience</h2>
+    <ol class="timeline">
+    {%- for job_id in t.experience_order %}
+    {%- assign j = r.experience | where: "id", job_id | first %}
+      <li class="job{% if j.end == 'present' %} current{% endif %}">
+        <div class="job-head"><h3>{{ j.title }}</h3><span class="job-dates">{% include resume-dates.html start=j.start end=j.end %}</span></div>
+        <p class="job-org">{{ j.org }} <span class="loc">· {{ j.location }}</span></p>
+        {%- capture bullets %}{% include resume-bullets.html bullets=j.bullets id=id %}{% endcapture %}
+        {%- assign bullets = bullets | strip %}
+        {%- if bullets != "" %}<ul>{{ bullets }}</ul>{% endif %}
+        {%- comment %} Project blocks: the one holding the top-ranked bullet goes first. {% endcomment %}
+        {%- assign done = "," %}
+        {%- for n in (1..30) %}{% for p in j.projects %}{% for b in p.bullets %}{% if b.rank[id] == n %}
+        {%- assign key = "," | append: p.id | append: "," %}
+        {%- unless done contains key %}{% assign done = done | append: p.id | append: "," %}
+        <div class="job-project">
+          <div class="job-head"><h4>{{ p.name }}</h4><span class="job-dates">{% include resume-dates.html start=p.start end=p.end %}</span></div>
+          <ul>{% include resume-bullets.html bullets=p.bullets id=id %}</ul>
+        </div>
+        {%- endunless %}{% endif %}{% endfor %}{% endfor %}{% endfor %}
+      </li>
+    {%- endfor %}
+    </ol>
+  </section>
+
+  {%- when "projects" %}
+  <section class="r-section"><h2>Projects</h2>
+    <ul class="r-list">
+    {%- for name in t.featured_projects %}{% assign p = site.data.portfolio | where: "title", name | first %}
+      <li><strong>{{ p.resume_title | default: p.title }}</strong> ({{ p.year }}). {{ p.resume_summary | default: p.summary }}{% if p.links[0] %} <a class="no-print" href="{{ p.links[0].url }}" target="_blank" rel="noopener">{{ p.links[0].label }} ↗</a>{% endif %}</li>
+    {%- endfor %}
+    </ul>
+  </section>
+
+  {%- when "skills" %}
+  <section class="r-section"><h2>Skills</h2>
+    <ul class="r-list">{% for g in t.skills %}<li><strong>{{ g.group }}:</strong> {{ g.items | join: ", " }}</li>{% endfor %}</ul>
+  </section>
+
+  {%- when "publications" %}
+  <section class="r-section"><h2>Publications</h2>
+    <ul class="r-list">
+    {%- for n in (1..10) %}{% for p in r.publications %}{% if p.rank[id] == n %}
+      <li>{{ p.title }}. <em>{{ p.venue }}</em>{% if p.year %}, {{ p.year }}{% endif %}.{% if p.url %} <a href="{{ p.url }}">{{ p.url | remove: "https://" }}</a>{% endif %}</li>
+    {%- endif %}{% endfor %}{% endfor %}
+    </ul>
+  </section>
+
+  {%- when "talks" %}
+  <section class="r-section"><h2>Talks</h2>
+    <ul class="r-list">{% for x in r.talks %}{% if x.tracks contains id %}<li>{{ x.title }}. {{ x.venue }}, {{ x.year }}.</li>{% endif %}{% endfor %}</ul>
+  </section>
+
+  {%- when "education" %}
+  <section class="r-section"><h2>Education</h2>
+    <ul class="r-list">
+    {%- for n in (1..10) %}{% for e in r.education %}{% if e.rank[id] == n %}
+      <li><strong>{{ e.degree }}</strong>, {{ e.school }}{% if e.years %}, {{ e.years }}{% endif %}</li>
+    {%- endif %}{% endfor %}{% endfor %}
+    </ul>
+  </section>
+
+  {%- when "certifications" %}
+  <section class="r-section"><h2>Certifications</h2>
+    <ul class="r-list r-inline">{% for c in r.certifications %}{% if c.tracks contains id %}<li>{{ c.name }}, {{ c.org }}, {{ c.year }}</li>{% endif %}{% endfor %}</ul>
+  </section>
+
+  {%- when "organizations" %}
+  <section class="r-section"><h2>Organizations</h2>
+    <ul class="r-list r-inline">{% for o in r.organizations %}{% if o.tracks contains id %}<li>{{ o.name }}, {{ o.role }}, {{ o.years }}</li>{% endif %}{% endfor %}</ul>
+  </section>
+
+  {%- when "athletics" %}
+  <section class="r-section"><h2>Athletics</h2>
+    <ul class="r-list">{% for a in r.athletics %}{% if a.tracks contains id %}<li><strong>{{ a.name }}:</strong> {{ a.detail }}</li>{% endif %}{% endfor %}</ul>
+  </section>
+  {%- endcase %}
+  {%- endfor %}
+</article>
+<p class="no-print"><a class="back" href="/resume/">← Full résumé and other versions</a></p>
+</div>

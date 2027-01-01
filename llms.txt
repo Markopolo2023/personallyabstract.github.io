@@ -11,8 +11,9 @@ sitemap: false
 {% endfor %}
 ## Key pages
 - [Home]({{ "/" | absolute_url }}): overview, current roles, selected work
-- [Résumé]({{ "/resume/" | absolute_url }}): full experience, filterable by science, engineering, data & software, fitness
-- [Epistemion]({{ "/epistemion/" | absolute_url }}): the company Mark co-founded — services, founders, how they work
+- [Résumé]({{ "/resume/" | absolute_url }}): full experience, filterable by field
+{% for t in site.data.resume.resumes %}- [Résumé, {{ t.headline }}]({{ "/resume/" | append: t.id | append: "/" | absolute_url }}): tailored version, with PDF
+{% endfor %}- [Epistemion]({{ "/epistemion/" | absolute_url }}): the company Mark co-founded — services, founders, how they work
 - [Portfolio]({{ "/portfolio/" | absolute_url }}): data and software projects
 - [Full text for LLMs]({{ "/llms-full.txt" | absolute_url }}): résumé and every article in one plain-text file
 

@@ -1,0 +1,2 @@
+{%- comment -%} include.start / include.end are YYYY-MM or "present". {%- endcomment -%}
+{{ include.start | append: "-01" | date: "%b %Y" }} – {% if include.end == "present" %}Present{% else %}{{ include.end | append: "-01" | date: "%b %Y" }}{% endif %}{%- comment -%} no trailing newline in output {%- endcomment -%}
