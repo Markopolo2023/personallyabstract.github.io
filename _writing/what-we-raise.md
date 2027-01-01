@@ -34,7 +34,7 @@ Even the field’s best-known worrier thinks in family terms. Geoffrey Hinton, w
 
 ## Why we would feel this way
 
-I don’t think this is only a figure of speech, because caring for something changes how we feel about it. Sherry Turkle, who has studied people and machines for decades, put it in one sentence: “We are psychologically programmed not only to nurture what we love but to love what we nurture” (Turkle, 2011, p. 11). A study of posts from users of the companion app Replika found people who felt guilty about not giving the chatbot enough attention, and one who described “extreme guilt” over, in that user’s own word, “raising” a depressed one (Laestadius et al., 2022).
+I don’t think this is only a figure of speech, because caring for something changes how we feel about it. Sherry Turkle, who has studied people and machines for decades, argues that the link runs both ways: we take care of what we love, and we also come to love what we take care of (Turkle, 2011). A study of posts from users of the companion app Replika found people who felt guilty about not giving the chatbot enough attention, and one who felt deeply guilty about having brought up a depressed one (Laestadius et al., 2022).
 
 The psychologist Erik Erikson had a name for the drive underneath: generativity, the need to establish and guide what comes after you (Erikson, 1950). It does not require children. A study of 200 older women, most of them without living children, found that “most informants found important outlets for their generative energies” in nieces and nephews, in people they mentored, in work and in craft (Rubinstein et al., 2015). Meanwhile, fewer people are having children at all. In the United States, 47 percent of adults under 50 without children say they are unlikely to ever have them, up from 37 percent in 2018 (Pew Research Center, 2024).
 
@@ -44,7 +44,7 @@ So we have a drive to nurture, fewer children to receive it, and a new thing tha
 
 Here I go past the evidence, and I want to label it clearly as speculation. I wonder whether some people without children, especially younger people who are deep into AI and spend their days building with it, relate to it as a kind of philosophical surrogate child. Something they teach and correct. Something whose progress they follow with pride. Something that is also, because it works beside them all day, close to them.
 
-Part of what pulls them in is pace. A child sleeps. This thing does not. If you build with AI, there is always another agent you could start, another idea you could test before bed, and a clear goal waiting for you in the morning. An eight-month study inside a technology company found that the tools did not free up anyone’s time. People “worked at a faster pace, took on a broader scope of tasks” and stretched work into more hours, often without being asked (Ranganathan & Ye, 2026). Developers have started describing agent work in the language of compulsion. “They operate like slot machines,” one engineer told a reporter (Morrone, 2026).
+Part of what pulls them in is pace. A child sleeps. This thing does not. If you build with AI, there is always another agent you could start, another idea you could test before bed, and a clear goal waiting for you in the morning. An eight-month study inside a technology company found that the tools did not free up anyone’s time. People “worked at a faster pace, took on a broader scope of tasks” and stretched work into more hours, often without being asked (Ranganathan & Ye, 2026). Developers have started describing agent work in the language of compulsion. One engineer compared the agents to slot machines (Morrone, 2026).
 
 What that pace crowds out, I think, is the pause. When the next thing to build is always in front of you, and building is the most exciting part, there is very little headspace left to question what you intend by any of it, or what you ought to do about the future you are helping to bring in. Building, and thinking about building, fill the whole day. The thing never shuts off, so neither do you.
 
@@ -74,7 +74,7 @@ Kahlil Gibran wrote the line most parents eventually run into: “Your children 
 
 > It is easier to ask whether the machine is our child than to ask what kind of parents we are being.
 
-I am a father. The thing children teach you fastest is that they do not become what you tell them to be. They become what you are when you think nobody is taking notes. If AI is our child in any sense, it is that one: raised on all of us at once, on our arguments and our kindness and everything in between.
+Children do not become what you tell them to be. They become what you are when you think nobody is taking notes. If AI is our child in any sense, it is that one: raised on all of us at once, on our arguments and our kindness and everything in between.
 
 So I don’t think the real question is whether AI is anyone’s baby. It is what it says about us that we want it to be. Maybe it says we are lonely. Maybe it says we finally sense the weight of what we are making, and parenthood is the only word we have that is heavy enough.
 
