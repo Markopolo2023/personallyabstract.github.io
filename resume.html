@@ -28,25 +28,18 @@ hide_title: true
         <li><a href="https://epistemion.com" target="_blank" rel="noopener">epistemion.com</a></li>
       </ul>
     </div>
-    <div class="no-print"><button class="btn btn-ghost" type="button" data-print>Download PDF</button></div>
   </header>
 
-  <div class="filter-bar" role="group" aria-label="Filter résumé">
-    <span class="label">View</span>
-    <button class="chip" type="button" data-set-filter="all" data-title="{{ r.everything.title }}" aria-pressed="true">Everything</button>
-    {%- for v in r.resumes %}
-    <button class="chip" type="button" data-set-filter="{{ v.id }}" data-title="{{ v.headline }}" aria-pressed="false">{{ v.label }}</button>
-    {%- endfor %}
-  </div>
-
-  <section class="resume-picks no-print" aria-labelledby="picks-h">
-    <h2 id="picks-h" class="small-head">Tailored versions, each with its own PDF</h2>
-    <ul>
-      {%- for t in r.resumes %}
-      <li><a href="{{ '/resume/' | append: t.id | append: '/' | relative_url }}">{{ t.headline }}</a></li>
+  <div class="filter-bar">
+    <label class="label" for="resume-view">Field</label>
+    <select id="resume-view" class="view-select" data-filter-select>
+      <option value="all" data-title="{{ r.everything.title }}">Everything</option>
+      {%- for v in r.resumes %}
+      <option value="{{ v.id }}" data-title="{{ v.headline }}">{{ v.label }}</option>
       {%- endfor %}
-    </ul>
-  </section>
+    </select>
+    <button class="btn btn-ghost" type="button" data-print>Printable PDF</button>
+  </div>
 
   <div class="resume-grid">
     <div>
@@ -157,4 +150,7 @@ hide_title: true
       </div>
     </aside>
   </div>
+  <p class="resume-pages no-print">Résumés by field:
+    {% for t in r.resumes %}<a href="{{ '/resume/' | append: t.id | append: '/' | relative_url }}">{{ t.label }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
+  </p>
 </div>
