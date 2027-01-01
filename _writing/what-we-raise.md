@@ -24,7 +24,7 @@ The language has not faded. In 2025, Richard Sutton, one of the founders of rein
 
 ## Sending it out into the world
 
-The people building today’s systems talk the same way. When Anthropic first published the constitution it trains its Claude models on, in January 2026, the document said of shaping a new mind: “In some ways, this has analogies to parents raising a child” (Anthropic, 2026). Amanda Askell, its lead author, told an interviewer, “I’ve often had the worry that Claude will end up being a troublesome teenager” (Valentine, 2026). The essayist Meghan O’Gieblyn reports that Anthropic’s chief executive, Dario Amodei, described the document as having “the vibe of a letter from a deceased parent sealed until adulthood” (O’Gieblyn, 2026).
+The people building today’s systems talk the same way. In January 2026, when Anthropic published the first version of its current constitution, the document it trains its Claude models on, it said of shaping a new mind: “In some ways, this has analogies to parents raising a child or to cases where humans raise other animals.” It added, “But it’s also quite different” (Anthropic, 2026). Amanda Askell, its lead author, told an interviewer, “I’ve often had the worry that Claude will end up being a troublesome teenager” (Valentine, 2026). The essayist Meghan O’Gieblyn reports that Anthropic’s chief executive, Dario Amodei, described the document as having “the vibe of a letter from a deceased parent sealed until adulthood” (O’Gieblyn, 2026).
 
 A letter for a child to open later is written by someone who knows the child is leaving. That is the part of parenthood I hear most in this talk: the release. Mary Shelley caught it two centuries ago. In 1831 she wrote a new introduction to *Frankenstein*, her novel about a man who makes a mind and then refuses to raise it, and she closed it like a mother standing at a doorway: “And now, once again, I bid my hideous progeny go forth and prosper. I have an affection for it, for it was the offspring of happy days” (Shelley, 1831).
 
@@ -56,7 +56,7 @@ I should be honest about the gaps. Nobody has tested this idea directly. I looke
 
 I don’t think these settle it, for three reasons.
 
-First, people rarely announce that something has become a stand-in for a child. The survey that found friends and partners offered sixteen roles to choose from, and child was not one of them. In the same study’s interviews, one participant described other users this way: “They talk about training them and raising them to their liking” (Manoli et al., 2025). Research on pets shows the same quiet pattern. An anthropologist who studies child-free pet owners found they were “not unthinkingly replacing human children with ‘fur babies,’” and also that “nonparents reported higher rates of general attachment to their animals” (Volsche, 2021).
+First, people rarely announce that something has become a stand-in for a child. The survey that found friends and partners offered sixteen roles to choose from. “Family member” was on the list, but child was not (Manoli et al., 2025). Research on pets shows the same quiet pattern. An anthropologist who studies child-free pet owners found they were “not unthinkingly replacing human children with ‘fur babies,’” and also that “nonparents reported higher rates of general attachment to their animals” (Volsche, 2021).
 
 Second, the 2.9 percent counts conversations about feelings. The attachment I am describing would not show up there. It would look like work: long hours of building, correcting and checking in on what the thing has done. That is close to what the workplace study describes.
 
@@ -96,7 +96,7 @@ Laestadius, L., Bishop, A., Gonzalez, M., Illenčík, D., & Campos-Castillo, C. 
 
 Manoli, A., Pauketat, J. V. T., Ladak, A., Noh, H., Hwang, A. H.-C., & Anthis, J. R. (2025). “She’s like a person but better”: Characterizing companion-assistant dynamics in human-AI relationships. *arXiv*. <https://arxiv.org/html/2510.15905v2>
 
-Minsky, M. (1994). Will robots inherit the earth? *Scientific American, 271*(4). [MIT copy](https://web.mit.edu/dxh/www/marvin/web.media.mit.edu/~minsky/papers/sciam.inherit.html)
+Minsky, M. (1994). Will robots inherit the earth? *Scientific American, 271*(4), 108–113. [MIT copy](https://web.mit.edu/dxh/www/marvin/web.media.mit.edu/~minsky/papers/sciam.inherit.html)
 
 Moravec, H. (1988). *Mind children: The future of robot and human intelligence*. Harvard University Press.
 
@@ -110,7 +110,7 @@ Pew Research Center. (2024, July 25). *The experiences of U.S. adults who don’
 
 Pontin, J. (2006, November 1). Thinking machines. *MIT Technology Review*. <https://www.technologyreview.com/2006/11/01/227633/thinking-machines/>
 
-Ranganathan, A., & Ye, X. M. (2026, February). AI doesn’t reduce work. It intensifies it. *Harvard Business Review*. Summarized by [Berkeley Haas News](https://newsroom.haas.berkeley.edu/ai-promised-to-free-up-workers-time-uc-berkeley-haas-researchers-found-the-opposite/).
+Ranganathan, A., & Ye, X. M. (2026, February 9). AI doesn’t reduce work—it intensifies it. *Harvard Business Review*. <https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it> Summarized by [Berkeley Haas News](https://newsroom.haas.berkeley.edu/ai-promised-to-free-up-workers-time-uc-berkeley-haas-researchers-found-the-opposite/).
 
 Rubinstein, R. L., Girling, L. M., de Medeiros, K., Brazda, M., & Hannum, S. (2015). Extending the framework of generativity theory through research: A qualitative study. *The Gerontologist, 55*(4), 548–559. <https://pmc.ncbi.nlm.nih.gov/articles/PMC4542587>
 
@@ -126,6 +126,6 @@ Turing, A. M. (1950). Computing machinery and intelligence. *Mind, 59*(236), 433
 
 Turkle, S. (2011). *Alone together: Why we expect more from technology and less from each other*. Basic Books.
 
-Valentine, C. (2026, October 26). Interview with Amanda Askell. *W Magazine*. <https://www.wmagazine.com/culture/amanda-askell-claude-ai-interview>
+Valentine, C. (2026, October 26). Can AI have a moral compass? Amanda Askell is working on it. *W Magazine*. <https://www.wmagazine.com/culture/amanda-askell-claude-ai-interview>
 
 Volsche, S. (2021). Dog and cat “moms and dads” really are parenting their pets. *The Conversation*, reprinted in *Scientific American*. <https://www.scientificamerican.com/article/dog-and-cat-moms-and-dads-really-are-parenting-their-pets/>
