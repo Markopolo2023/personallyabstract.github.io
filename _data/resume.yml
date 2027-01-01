@@ -388,7 +388,7 @@ experience:
       variants:
         water: Led the effort to digitize 50+ years of water records into one searchable database of 3,500+ records.
         scisoft: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF records into a searchable database of 3,500+ records. Python pipelines and AI-powered OCR automated 85% of the 1,000+ source files.
-        data: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF water reports into a searchable database of 3,500+ records. Python pipelines and AI-powered OCR automated 85% of the 1,000+ source files.
+        data: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF water reports into a searchable database of 3,500+ records. Python and AI-powered OCR automated 85% of 1,000+ files.
         ai: Led the effort to turn 50+ years of handwritten, Word, Excel and PDF records into a searchable database of 3,500+ records. Python pipelines and AI-powered OCR automated 85% of the 1,000+ source files.
         fullstack: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF records into a searchable database of 3,500+ records. Python and AI-powered OCR automated 85% of the 1,000+ source files.
     - id: iwt-fixtures
