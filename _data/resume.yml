@@ -9,14 +9,14 @@
 
 everything:
   title: Chemist · Engineer · Developer · Founder
-  summary: 'Chemist, engineer and developer with 10+ years of turning ideas into working systems: plasma reactors, a DOE-funded CO₂-capture pilot lab, and the data systems behind a statewide water-treatment program. Curious about physics, AI, philosophy and fitness too, but a builder at heart. Co-founder of Epistemion, an industrial-automation and agentic-AI company.'
+  summary: 'Chemist, engineer and software developer with 10+ years of experience across research, field and commercial laboratories. Work includes plasma reactor design, commissioning a DOE-funded CO₂-capture pilot lab, and building the data systems behind a statewide water-treatment program. Co-founder of Epistemion, an industrial-automation and agentic-AI company.'
 
 resumes:
 - id: water
   label: Water treatment
   headline: Industrial Water Treatment Chemist
   max_pages: 1
-  summary: Field chemist for a statewide water-treatment program, working on boilers, cooling towers and closed loops at 50 sites a year across prisons, data centers and IDOT facilities. I also built the reporting app our field chemists use on site visits, and I fix instruments when they break.
+  summary: 'Field chemist for a statewide water-treatment program, responsible for boilers, cooling towers and closed loops at 50 sites a year, including prisons, data centers and IDOT facilities. Developed the reporting app the program’s field chemists use on site visits. Experienced in instrument repair.'
   section_order: [summary, highlights, experience, skills, talks, organizations, education]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: []
@@ -31,7 +31,7 @@ resumes:
   label: Scientific software
   headline: Scientific Software Developer
   max_pages: 2
-  summary: 'Chemist who writes scientific software: field apps, reaction-analysis tools, plasma models and a lab notebook. Built the reporting app that six field chemists use across a statewide water-treatment program. Has also spent 10+ years running, repairing and validating the lab instruments that produce the data.'
+  summary: 'Chemist and software developer specializing in scientific applications, including field reporting, reaction analysis, plasma modeling and laboratory notebooks. Developed the reporting app used by six field chemists across a statewide water-treatment program. Brings 10+ years of experience operating, repairing and validating laboratory instruments.'
   section_order: [summary, highlights, experience, projects, skills, publications, talks, education, certifications]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: [IWT-DSR — Water Treatment Reporting App, UV-Vis Spectral Matcher, Plasma Ammonia Synthesis Simulation, Adversaria ELN]
@@ -48,7 +48,7 @@ resumes:
   label: Analytical chemistry
   headline: Analytical Chemist & Instrumentation Specialist
   max_pages: 2
-  summary: Analytical chemist with 10+ years in research, commercial and field labs, working with HPLC, GC, LC-MS, UV-Vis and isotope-ratio mass spectrometry. I develop and validate methods, and I have repaired about 50 instruments, including HPLC-UV, IC and a GC-MS that I fully took apart and rebuilt. I also write software for the data, including a tool that matches UV-Vis spectra against a standard library.
+  summary: 'Analytical chemist with 10+ years of experience in research, commercial and field laboratories, using HPLC, GC, LC-MS, UV-Vis and isotope-ratio mass spectrometry. Develops and validates methods, and has repaired about 50 instruments, including HPLC-UV and IC systems and a GC-MS that was fully disassembled and rebuilt. Also develops analysis software, including a tool that matches UV-Vis spectra against a standard library.'
   section_order: [summary, highlights, experience, skills, projects, publications, talks, education, organizations]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: [UV-Vis Spectral Matcher, Water-Line Database]
@@ -67,7 +67,7 @@ resumes:
   label: Data & water
   headline: Data Engineer & Scientist, Water and Environment
   max_pages: 1
-  summary: Chemist who builds the databases, pipelines and dashboards behind a statewide water-treatment program. I also sample and test water at 50 sites a year, so I know how the numbers are collected before they reach a database.
+  summary: 'Chemist and data developer responsible for the databases, pipelines and dashboards behind a statewide water-treatment program. Combines data engineering with direct field experience, sampling and testing water at 50 sites a year.'
   section_order: [summary, highlights, experience, projects, skills, talks, certifications, education]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: [Water Data Dashboard]
@@ -82,7 +82,7 @@ resumes:
   label: Plasma & carbon R&D
   headline: Plasma & Carbon Utilization R&D
   max_pages: 2
-  summary: Chemist who has built 10 plasma reactors (gliding arc, spark and DBD designs), along with the pulsed power circuits and modeling software behind them. I also commissioned a pilot-scale test lab for CO₂ capture at a coal-fired power plant, so I have worked on both capturing CO₂ and converting it. I repair my own instruments and write my own analysis tools.
+  summary: 'Research chemist who has designed, built and tested 10 plasma reactors, including gliding arc, spark discharge and DBD designs, and developed the pulsed power circuits and modeling software that support them. Commissioned a pilot-scale test laboratory for CO₂ capture at a coal-fired power plant, adding carbon-capture experience to work in CO₂ conversion.'
   section_order: [summary, highlights, experience, projects, skills, publications, talks, education, certifications]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: [Plasma Ammonia Synthesis Simulation]
@@ -99,7 +99,7 @@ resumes:
   label: Applied AI
   headline: Applied AI & Automation Engineer
   max_pages: 1
-  summary: Chemist and developer who builds AI systems for labs and field crews. Co-founded Epistemion, where I architect multi-agent systems with governed build and validation pipelines. I also do the field and lab work these tools are for, including water treatment at 50 sites a year.
+  summary: 'Chemist and developer who builds AI systems for laboratories and field teams. Co-founder of Epistemion, responsible for multi-agent architectures with governed build and validation pipelines. Brings direct laboratory and field experience, including water treatment at 50 sites a year.'
   section_order: [summary, highlights, experience, projects, skills, talks, education, certifications]
   experience_order: [epistemion, uiuc-specialist, uiuc-research, aardsma, isotech]
   featured_projects: [Adversaria ELN]
@@ -114,7 +114,7 @@ resumes:
   label: Full-stack & mobile
   headline: Full-Stack & Mobile Engineer
   max_pages: 1
-  summary: 'I build mobile, web and backend software, mostly in Flutter, React/TypeScript, Node.js and Python. I am also a working chemist: I built the reporting app that six field chemists use statewide, and I do field chemistry in that same program. At Epistemion, which I co-founded, I am acting lead developer.'
+  summary: 'Full-stack developer building mobile, web and backend software with Flutter, React/TypeScript, Node.js and Python. Co-founder and acting lead developer at Epistemion. Developed the reporting app used by six field chemists across a statewide water-treatment program, informed by direct experience as a field chemist in that program.'
   section_order: [summary, highlights, skills, experience, talks, education, certifications]
   experience_order: [epistemion, uiuc-specialist, uiuc-research, aardsma, isotech]
   featured_projects: []
@@ -129,7 +129,7 @@ resumes:
   label: Founder
   headline: Technical Founder, Product & Business Development
   max_pages: 1
-  summary: I co-founded Epistemion, an industrial-automation and agentic-AI firm, where I build products, lead business development and act as CFO. Before that I started a personal training business and ran it for seven years. I am also a working field chemist, so I build software for jobs I have done myself.
+  summary: 'Co-founder of Epistemion, an industrial-automation and agentic-AI firm, with responsibility for product development, business development and finance as CFO. Previously founded a personal training business and operated it for seven years. Brings direct experience as a field chemist to the design of software for technical work.'
   section_order: [summary, highlights, experience, skills, education, certifications]
   experience_order: [epistemion, uiuc-specialist, approachable, uiuc-research, aardsma, isotech]
   featured_projects: []
@@ -144,7 +144,7 @@ resumes:
   label: Biochemistry
   headline: Biochemistry Research Associate
   max_pages: 2
-  summary: Chemist who expressed, purified and characterized mammalian cytochrome P450 enzymes, ran the metabolism studies, and co-authored papers in Biochemistry and JCI Insight. I also synthesize sensitive lipids, develop separation methods, and write Python to analyze the data. When the HPLC or mass spectrometer breaks, I can repair it myself.
+  summary: 'Chemist experienced in the expression, purification and characterization of mammalian cytochrome P450 enzymes and in metabolism studies, with co-authored papers in Biochemistry and JCI Insight. Additional experience in the synthesis of sensitive lipids, separation method development, data analysis in Python, and repair of HPLC and mass spectrometry instruments.'
   section_order: [summary, highlights, experience, publications, skills, projects, education]
   experience_order: [uiuc-research, epistemion, uiuc-specialist, aardsma, isotech]
   featured_projects: [UV-Vis Spectral Matcher]
@@ -161,7 +161,7 @@ resumes:
   label: Fitness
   headline: Personal Trainer & Coach
   max_pages: 1
-  summary: 'I ran Approachable Fitness, my own personal training business, for seven years and coached about 100 clients aged 13 to 70+ toward goals “big” or “small.” I trained as a chemist, and I built my own software to plan client workouts. I also compete: purple belt in Brazilian jiu-jitsu and obstacle-course racer.'
+  summary: 'Personal trainer and coach who founded Approachable Fitness and operated it for seven years, coaching about 100 clients aged 13 to 70+ with individual programs. Applies a scientific background in chemistry and developed custom software to plan client workouts. Competes in obstacle-course racing and holds a purple belt in Brazilian jiu-jitsu.'
   section_order: [summary, highlights, experience, athletics, skills, projects, certifications, education]
   experience_order: [approachable, epistemion]
   featured_projects: [Frostfire]
