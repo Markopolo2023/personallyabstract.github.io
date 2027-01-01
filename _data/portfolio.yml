@@ -1,7 +1,9 @@
 # Data & software portfolio. `featured: true` items also appear on the homepage.
+# `resume_title` / `resume_summary` = shorter wording used on the tailored resumes.
 # `group: product` = apps I built (shown first under "Apps & products"); `status` shows a badge instead of links.
 
 - title: WaterLog DSR
+  resume_summary: "Field-service platform for commercial water-treatment companies: an offline-first mobile app for techs, web tools for managers and a portal for facility customers. In a client pilot."
   group: product
   org: Epistemion
   summary: Field-service platform for commercial water-treatment companies — an offline-first mobile app for techs, web tools for managers, and an invite-only portal for facility customers. Routes, tests, doses, photos, signatures and Legionella compliance.
@@ -14,6 +16,7 @@
     - { label: waterlog-dsr.com, url: "https://waterlog-dsr.com/" }
 
 - title: Adversaria ELN
+  resume_summary: "Block-based electronic lab notebook for solo researchers and small labs, with voice dictation and an AI companion that reviews an experiment or proposes the next one. Coming soon."
   group: product
   org: Epistemion
   summary: Block-based electronic lab notebook for solo researchers and small labs — custom blocks, scientific templates, voice dictation and an AI companion that reviews an experiment or proposes the next one. Early research users report 15–25% faster discovery.
@@ -24,6 +27,7 @@
   status: Coming soon
 
 - title: Cozy Prose
+  resume_summary: "Writing app for books, articles and journals, with offline sync, voice dictation and inline AI help you can accept or rework. Coming soon."
   group: product
   org: Epistemion
   summary: A warm, quiet writing app for books, articles and journals — offline sync, voice dictation and inline AI writing help you can accept or reformulate.
@@ -34,6 +38,7 @@
   status: Coming soon
 
 - title: Frostfire
+  resume_summary: "Contrast-therapy tracker for cold plunge and sauna sessions, on phone and watch. Coming soon."
   group: product
   org: Epistemion
   summary: Contrast-therapy tracker for cold plunge and sauna sessions — log hot and cold cycles and see the trends, on phone and watch. Built by someone who plunges in a homemade barrel.
@@ -44,6 +49,8 @@
   status: Coming soon
 
 - title: IWT-DSR — Water Treatment Reporting App
+  resume_title: IWT-DSR
+  resume_summary: "Multi-platform app that replaced paper site reports for a statewide water-treatment program, with field data capture, reporting and analytics in one place."
   summary: Enterprise-grade, multi-platform app that replaced paper site reports for a statewide water-treatment program — field data capture, reporting and analytics in one place. Cut site-visit reporting time by 50%.
   image: /assets/img/portfolio/dsr_image4.jpg
   tags: [Flutter, Dart, Python, SQL, ML, LLM]
@@ -53,6 +60,7 @@
     - { label: Project overview, url: "https://github.com/Markopolo2023/IWT-DSR-Overview" }
 
 - title: Water-Line Database
+  resume_summary: "Fifty years of handwritten, Word, Excel and PDF water-treatment reports, cleaned, run through OCR and unified into one searchable research database."
   summary: Fifty years of historic water-treatment reports — handwritten, Word, Excel and PDF — cleaned, OCR’d and unified into one searchable research database.
   image: /assets/img/portfolio/waterlinedb.jpg
   tags: [Python, SQLite, pandas, OCR, ML]
@@ -62,6 +70,7 @@
     - { label: Overview, url: "https://github.com/Markopolo2023/Water_Line_DB/blob/main/README.md" }
 
 - title: Plasma Ammonia Synthesis Simulation
+  resume_summary: "Simulation of which factors drive plasma-enhanced ammonia (NH₃) synthesis, as a companion to hands-on reactor work."
   summary: Simulation exploring which factors drive plasma-enhanced ammonia (NH₃) synthesis — a computational companion to hands-on reactor work.
   image: /assets/img/portfolio/ammonia.jpg
   tags: [Python, Jupyter, NumPy, SciPy, pandas]

@@ -1,0 +1,7 @@
+{%- comment -%} Bullets on track include.id, by rank, then unranked. Uses the variant wording when there is one. {%- endcomment -%}
+{%- for n in (1..30) -%}{%- for b in include.bullets -%}{%- if b.tracks contains include.id and b.rank[include.id] == n %}
+<li>{{ b.variants[include.id] | default: b.text }}</li>
+{%- endif -%}{%- endfor -%}{%- endfor -%}
+{%- for b in include.bullets -%}{%- if b.tracks contains include.id -%}{%- unless b.rank[include.id] %}
+<li>{{ b.variants[include.id] | default: b.text }}</li>
+{%- endunless -%}{%- endif -%}{%- endfor -%}

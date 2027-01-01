@@ -1,301 +1,758 @@
-# Single source of truth for /resume/.
-# Every item carries `tracks`: which filtered views it appears in.
-# Tracks: science, engineering, data, fitness. ("all" view shows everything.)
+# Single source of truth for /resume/ and every tailored resume at /resume/<id>/.
+#
+# `resumes`  one entry per tailored resume: headline, summary, section order, page limit, skills.
+# `tracks`   which tailored resumes an item appears on. The Everything view always shows all items.
+# `rank`     per-resume order, lowest first. Items on a track without a rank come last.
+# `variants` per-resume wording. The base `text` is used when there is no variant.
+# Dates are YYYY-MM, or `present`.
+# Lines starting `# TODO(Mark)` are facts only Mark can supply. They never reach the site.
 
-views:
-  - id: all
-    label: Everything
-    title: Chemist · Engineer · Developer · Founder
-    summary: >-
-      Multidisciplinary, cross-functional scientist, engineer and developer — curious across chemistry,
-      physics, software, AI, philosophy and fitness, but a builder at heart. 10+ years turning ideas into
-      working systems: plasma reactors, a DOE-funded CO₂-capture pilot lab, and enterprise data platforms
-      for statewide water treatment. Co-founder of Epistemion, an industrial-automation and agentic-AI company.
-  - id: science
-    label: Science
-    title: Analytical & Plasma Chemist
-    summary: >-
-      Research scientist with 10+ years across analytical chemistry, biochemistry and plasma chemistry.
-      Hands-on with HPLC, GC-MS, LC-MS, UV-Vis and isotope-ratio mass spectrometry — operation, method
-      development, maintenance and repair. Three peer-reviewed papers (Plasma Chemistry and Plasma Processing, Biochemistry, JCI Insight) and a manuscript
-      in preparation; now leading plasma-based synthesis research focused on CO₂ utilization and mentoring students.
-  - id: engineering
-    label: Engineering
-    title: Engineer & Systems Analyst
-    summary: >-
-      Applied engineer who designs, builds and troubleshoots physical systems — plasma and Joule-heating
-      reactors, pulsed power supplies, water-treatment systems across 43+ sites and pilot-scale CO₂ capture. I prototype fixtures and
-      measurement rigs by hand, model fluid flow, heat transfer and electromagnetics in Python, and
-      iterate until the system performs — at home too, like a closed-loop, AC-chilled cold plunge.
-  - id: data
-    label: Data & Software
-    title: Data Scientist & Software Developer
-    summary: >-
-      Developer and data scientist who builds tools for real operations: a statewide Flutter app
-      that cut reporting time 50%+ for six field chemists, a 50-year water-treatment research database built with
-      AI-powered OCR, and scientific simulation software. Co-founder of Epistemion, building governed
-      agentic-AI systems and automation for clients.
-  - id: fitness
-    label: Fitness
-    title: Personal Trainer & Coach
-    summary: >-
-      Founded and ran Approachable Fitness (2019–2026, now closed), a client-centered personal training business that
-      helped clients aged 13 to 70+ reach goals “big” or “small.” NASM-certified
-      trainer, purple belt in Brazilian jiu-jitsu and obstacle-course racer.
+everything:
+  title: Chemist · Engineer · Developer · Founder
+  summary: 'Chemist, engineer and developer with 10+ years of turning ideas into working systems: plasma reactors, a DOE-funded CO₂-capture pilot lab, and the data systems behind a statewide water-treatment program. Curious about physics, AI, philosophy and fitness too, but a builder at heart. Co-founder of Epistemion, an industrial-automation and agentic-AI company.'
 
+resumes:
+- id: water
+  label: Water treatment
+  headline: Industrial Water Treatment Chemist
+  max_pages: 1
+  summary: Field chemist for a statewide water-treatment program, working on boilers, cooling towers and closed loops at 43+ sites across prisons, data centers and IDOT facilities. I also built the reporting app our field chemists use on site visits, and I fix instruments when they break.
+  section_order: [summary, highlights, experience, skills, talks, organizations, education]
+  experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
+  featured_projects: []
+  skills:
+  - group: Water
+    items: [Boilers, Cooling towers, Closed loops, Sampling, On-site testing, Treatment optimization, Troubleshooting]
+  - group: Lab
+    items: [HPLC, GC-MS, LC-MS, UV-Vis, Method validation, QA/QC, Instrument repair]
+  - group: Software & data
+    items: [Python, SQL, Flutter/Dart, Dash & Plotly, Excel]
+- id: scisoft
+  label: Scientific software
+  headline: Scientific Software Developer
+  max_pages: 2
+  summary: 'Chemist who writes scientific software: field apps, reaction-analysis tools, plasma models and a lab notebook. Built the reporting app that six field chemists use across a statewide water-treatment program. Has also spent 10+ years running, repairing and validating the lab instruments that produce the data.'
+  section_order: [summary, highlights, experience, projects, skills, publications, talks, education, certifications]
+  experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
+  featured_projects: [IWT-DSR — Water Treatment Reporting App, UV-Vis Spectral Matcher, Plasma Ammonia Synthesis Simulation, Adversaria ELN]
+  skills:
+  - group: Languages
+    items: [Python, C#, C++, Flutter/Dart, JavaScript, TypeScript, SQL]
+  - group: Scientific computing
+    items: [NumPy, pandas / SciPy, Jupyter, Dash & Plotly, Machine learning, Fluid & heat-transfer modeling, Electromagnetic modeling, MATLAB]
+  - group: Apps & infrastructure
+    items: [React, Node.js, PostgreSQL, SQLite, Firebase, Cloud Run, Git & CI/CD, LLMs & agentic AI]
+  - group: Instruments
+    items: [HPLC, GC-MS, LC-MS, UV-Vis, Isotope-ratio MS, Plasma diagnostics, Method validation, Instrument repair]
+- id: analytical
+  label: Analytical chemistry
+  headline: Analytical Chemist & Instrumentation Specialist
+  max_pages: 2
+  summary: Analytical chemist with 10+ years in research, commercial and field labs, working with HPLC, GC, LC-MS, UV-Vis and isotope-ratio mass spectrometry. I develop and validate methods, and I repair and rebuild the instruments they run on. I also write software for the data, including a tool that matches UV-Vis spectra against a standard library.
+  section_order: [summary, highlights, experience, skills, projects, publications, talks, education, organizations]
+  experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
+  featured_projects: [UV-Vis Spectral Matcher, Water-Line Database]
+  skills:
+  - group: Instruments
+    items: [HPLC, GC-MS, LC-MS, UV-Vis, Isotope-ratio MS, Instrument repair, Calibration]
+  - group: Methods
+    items: [Method development, Method validation, Chiral separation, QA/QC, Field sampling & on-site testing]
+  - group: Lab chemistry
+    items: [Protein expression & purification, Lipid synthesis, Plasma chemistry, Plasma diagnostics]
+  - group: Data
+    items: [Python, pandas / SciPy, Jupyter, SQL, Dash & Plotly]
+  - group: Lab leadership
+    items: [Lab management, Project management, Student training, Technical writing]
+- id: data
+  label: Data & water
+  headline: Data Engineer & Scientist, Water and Environment
+  max_pages: 1
+  summary: Chemist who builds the databases, pipelines and dashboards behind a statewide water-treatment program. I also sample and test water at 43+ sites, so I know how the numbers are collected before they reach a database.
+  section_order: [summary, highlights, experience, projects, skills, talks, certifications, education]
+  experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
+  featured_projects: [Water Data Dashboard]
+  skills:
+  - group: Data engineering
+    items: [Python, SQL, PostgreSQL, SQLite, pandas, pdfplumber, AI-powered OCR, Git & CI/CD]
+  - group: Analysis & ML
+    items: [Machine learning, SciPy, NumPy, Jupyter, Dash & Plotly, LLMs & agentic AI]
+  - group: Water & lab
+    items: [Water treatment systems, Field sampling & testing, Method validation, QA/QC]
+- id: plasma
+  label: Plasma & carbon R&D
+  headline: Plasma & Carbon Utilization R&D
+  max_pages: 2
+  summary: Chemist who designs, builds and tests plasma reactors for CO₂ utilization, along with the pulsed power circuits and modeling software behind them. I also commissioned a pilot-scale test lab for CO₂ capture at a coal-fired power plant, so I have worked on both capturing CO₂ and converting it. I repair my own instruments and write my own analysis tools.
+  section_order: [summary, highlights, experience, projects, skills, publications, talks, education, certifications]
+  experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
+  featured_projects: [Plasma Ammonia Synthesis Simulation]
+  skills:
+  - group: Plasma & reactors
+    items: [Reactor design, Plasma chemistry, Plasma diagnostics, Arc and glow discharges, Catalyst integration, Pulsed power supplies, Joule heating, Prototyping & fabrication]
+  - group: Modeling
+    items: [Fluid & heat-transfer modeling, Electromagnetic modeling, Python, NumPy / SciPy, C#, JavaScript, MATLAB, MathCAD, SolidWorks]
+  - group: Analytical
+    items: [GC-MS, HPLC, LC-MS, Isotope-ratio MS, UV-Vis, Method validation, Instrument repair, QA/QC]
+  - group: Leadership
+    items: [Project management, Lab management, Student mentoring, Technical writing]
+- id: ai
+  label: Applied AI
+  headline: Applied AI & Automation Engineer
+  max_pages: 1
+  summary: Chemist and developer who builds AI systems for labs, field crews and industrial clients. Co-founded Epistemion, where I architect multi-agent systems with governed build and validation pipelines. I also do the field and lab work these tools are for, including water treatment at 43+ sites.
+  section_order: [summary, highlights, experience, projects, skills, talks, education, certifications]
+  experience_order: [epistemion, uiuc-specialist, uiuc-research, aardsma, isotech]
+  featured_projects: [Adversaria ELN]
+  skills:
+  - group: AI
+    items: [LLMs & agentic AI, Multi-agent architectures, Machine learning, AI-powered OCR, Local AI compute]
+  - group: Software & data
+    items: [Python, SQL, Flutter/Dart, TypeScript, JavaScript, React, C#, PostgreSQL, Firebase, pandas / SciPy]
+  - group: Automation & infrastructure
+    items: [Git & CI/CD, Cloud Run, Data pipelines, Automated data logging]
+- id: fullstack
+  label: Full-stack & mobile
+  headline: Full-Stack & Mobile Engineer
+  max_pages: 1
+  summary: 'I build mobile, web and backend software, mostly in Flutter, React/TypeScript, Node.js and Python. I am also a working chemist: I built the reporting app that six field chemists use statewide, and I do field chemistry in that same program. At Epistemion, which I co-founded, I am acting lead developer.'
+  section_order: [summary, highlights, skills, experience, talks, education, certifications]
+  experience_order: [epistemion, uiuc-specialist, uiuc-research, aardsma, isotech]
+  featured_projects: []
+  skills:
+  - group: Mobile & web
+    items: [Flutter/Dart, Riverpod, React, TypeScript, JavaScript]
+  - group: Backend & data
+    items: [Node.js, PostgreSQL, Firebase, Python, SQL, SQLite, C#]
+  - group: Cloud & delivery
+    items: [Cloud Run, Git & CI/CD, LLMs & agentic AI, Machine learning]
+- id: founder
+  label: Founder
+  headline: Technical Founder, Product & Business Development
+  max_pages: 1
+  summary: I co-founded Epistemion, an industrial-automation and agentic-AI firm, where I build products, lead business development and act as CFO. Before that I started a personal training business and ran it for seven years. I am also a working field chemist, so I build software for jobs I have done myself.
+  section_order: [summary, highlights, experience, skills, education, certifications]
+  experience_order: [epistemion, uiuc-specialist, approachable, uiuc-research, aardsma, isotech]
+  featured_projects: []
+  skills:
+  - group: Business
+    items: [Business development, Strategic partnerships, Financial modeling, Technical writing, Public speaking]
+  - group: Leadership
+    items: [Project management, Team leadership, Lab management]
+  - group: Product & Software
+    items: [Flutter/Dart, React, TypeScript, Python, SQL, LLMs & agentic AI, Git & CI/CD]
+- id: biochem
+  label: Biochemistry
+  headline: Biochemistry Research Associate
+  max_pages: 2
+  summary: Chemist who expressed, purified and characterized mammalian cytochrome P450 enzymes, ran the metabolism studies, and co-authored papers in Biochemistry and JCI Insight. I also synthesize sensitive lipids, develop separation methods, and write Python to analyze the data. When the HPLC or mass spectrometer breaks, I can repair it myself.
+  section_order: [summary, highlights, experience, publications, skills, projects, education]
+  experience_order: [uiuc-research, epistemion, uiuc-specialist, aardsma, isotech]
+  featured_projects: [UV-Vis Spectral Matcher]
+  skills:
+  - group: Biochemistry
+    items: [Protein expression & purification, Cytochrome P450 enzymes, Metabolism studies, Lipid synthesis, Chiral separation]
+  - group: Analytical
+    items: [HPLC, LC-MS, GC-MS, UV-Vis, Isotope-ratio MS, Method validation, QA/QC]
+  - group: Data
+    items: [Python, pandas / SciPy, Jupyter, SQL]
+  - group: Lab
+    items: [Lab management, Instrument repair, Student training, Technical writing]
+- id: fitness
+  label: Fitness
+  headline: Personal Trainer & Coach
+  max_pages: 1
+  summary: 'I ran Approachable Fitness, my own personal training business, for seven years and coached clients aged 13 to 70+ toward goals “big” or “small.” I trained as a chemist, and I built my own software to plan client workouts. I also compete: purple belt in Brazilian jiu-jitsu and obstacle-course racer.'
+  section_order: [summary, highlights, experience, athletics, skills, projects, certifications, education]
+  experience_order: [approachable, epistemion]
+  featured_projects: [Frostfire]
+  skills:
+  - group: Coaching
+    items: [Personal training, Program design, Client goal-setting, Motivation & accountability, Strength & conditioning]
+  - group: Leadership
+    items: [Project management, Team leadership, Business development, Public speaking]
+
+# Web-only stat cards. Track `all` is the Everything view.
 highlights:
-  # `views` = exactly which résumé views show this stat ("all" = the Everything view).
-  # General
-  - { value: "10+", label: "years across research, engineering and software", views: [all] }
-  - { value: "2025", label: "co-founded Epistemion, an automation & agentic-AI firm", views: [all] }
-  - { value: "8", label: "papers, manuscripts & talks — from Biochemistry to AI for water", views: [all] }
-  # Science
-  - { value: "3 + 1", label: "peer-reviewed papers published, plus 1 manuscript in prep", views: [science] }
-  - { value: "5%", label: "higher CO₂→CO conversion from more efficient reactor design", views: [science] }
-  - { value: "C-SPARK", label: "software I built to map plasma surface-chemistry reactions", views: [science] }
-  - { value: "DOE pilot", label: "led the team that established the testing lab, troubleshot equipment and got it up and running", views: [science] }
-  # Engineering
-  - { value: "43+", label: "water-treatment sites and facilities served in the field", views: [engineering] }
-  - { value: "5%", label: "conversion gain from redesigning plasma reactors", views: [engineering] }
-  - { value: "50 yrs", label: "of handwritten & legacy water records digitized into one database", views: [engineering] }
-  - { value: "Joule", label: "heating reactor & pulsed-power circuitry built for an NETL project", views: [engineering] }
-  # Data & software
-  - { value: "50%+", label: "faster reporting with the statewide IWT-DSR app", views: [data] }
-  - { value: "25–50%", label: "less time per site visit for six field chemists", views: [data] }
-  - { value: "4", label: "apps built — WaterLog DSR live, three more coming soon", views: [data] }
-  - { value: "15–25%", label: "faster discovery reported by Adversaria ELN research users", views: [data] }
-  # Fitness
-  - { value: "13–70+", label: "client ages coached over seven years", views: [fitness] }
-  - { value: "30+ lb", label: "fat loss and 10–20 lb muscle gains for standout clients", views: [fitness] }
-  - { value: "Purple", label: "belt in Brazilian jiu-jitsu", views: [fitness] }
-  - { value: "Medals", label: "at IBJJF, Fuji and American Grappling — gi & no-gi", views: [fitness] }
+- value: 10+
+  label: years across research, engineering and software
+  tracks: [all]
+- value: '2025'
+  label: co-founded Epistemion, an automation & agentic-AI firm
+  tracks: [all]
+- value: '8'
+  label: papers, manuscripts & talks, from Biochemistry to AI for water
+  tracks: [all]
+- value: 43+
+  label: water-treatment sites served in the field
+  tracks: [water, data]
+- value: 25–50%
+  label: less time per site visit with the IWT-DSR app
+  tracks: [water]
+- value: 50+ yrs
+  label: of water-treatment records digitized into one database
+  tracks: [water]
+- value: DOC
+  label: Illinois Department of Corrections security clearance
+  tracks: [water]
+- value: 50%+
+  label: less reporting time with the statewide IWT-DSR app
+  tracks: [scisoft, data, ai, fullstack]
+- value: C-SPARK
+  label: software I built to identify plasma surface-chemistry reactions
+  tracks: [scisoft]
+- value: 50+ years
+  label: of water-treatment records digitized into one searchable database
+  tracks: [scisoft]
+- value: 15–25%
+  label: faster discovery reported by early Adversaria ELN users
+  tracks: [scisoft]
+- value: DOE pilot
+  label: CO₂-capture test lab commissioned, and brought back after an instrument failure
+  tracks: [analytical]
+- value: '3'
+  label: peer-reviewed papers co-authored, plus 1 manuscript in preparation
+  tracks: [analytical]
+- value: 43+
+  label: water-treatment sites sampled and tested in the field
+  tracks: [analytical]
+- value: 10+
+  label: years in analytical, biochemistry and plasma chemistry work
+  tracks: [analytical]
+- value: 50+ yrs
+  label: of water-treatment records digitized into one searchable database
+  tracks: [data]
+- value: 25–50%
+  label: less time per site visit for six field chemists
+  tracks: [data, fullstack]
+- value: 5%
+  label: higher CO₂-to-CO conversion from a reactor I helped design
+  tracks: [plasma]
+- value: '2026'
+  label: co-authored paper in Plasma Chemistry and Plasma Processing
+  tracks: [plasma]
+- value: NETL
+  label: project for which I developed the pulsed Joule-heating system
+  tracks: [plasma]
+- value: DOE pilot
+  label: CO₂-capture test lab commissioned at a coal-fired power plant
+  tracks: [plasma]
+- value: 50+ yrs
+  label: of water-treatment records digitized with AI-powered OCR
+  tracks: [ai]
+- value: 4-part
+  label: AI for Water Intelligence talk series, Illinois State Water Survey
+  tracks: [ai]
+- value: '2025'
+  label: co-founded Epistemion, an automation and agentic-AI firm
+  tracks: [ai, founder]
+- value: '4'
+  label: 'Epistemion apps built: WaterLog DSR in a client pilot, three coming soon'
+  tracks: [fullstack]
+- value: 50+ yrs
+  label: of water records digitized into one searchable database
+  tracks: [fullstack]
+- value: 7 years
+  label: running my own personal training business
+  tracks: [founder]
+- value: '4'
+  label: apps built, with WaterLog DSR live in a client pilot
+  tracks: [founder]
+- value: 50%+
+  label: less reporting time with the statewide app I built for field chemists
+  tracks: [founder]
+- value: P450
+  label: mammalian enzymes expressed, purified and characterized
+  tracks: [biochem]
+- value: '2'
+  label: biochemistry papers published, in Biochemistry and JCI Insight
+  tracks: [biochem]
+- value: Chiral
+  label: separation method developed for lipid enantiomers
+  tracks: [biochem]
+- value: Lab move
+  label: managed from UIUC to Georgia Tech
+  tracks: [biochem]
+- value: 13–70+
+  label: client ages coached over seven years
+  tracks: [fitness]
+- value: 30+ lb
+  label: fat loss among standout client results
+  tracks: [fitness]
+- value: 10–20 lb
+  label: muscle gains among standout client results
+  tracks: [fitness]
+- value: Purple
+  label: belt in Brazilian jiu-jitsu, with medals in gi and no-gi
+  tracks: [fitness]
 
 experience:
-  - title: Plasma Chemistry Research Supervisor & Strategic Partner
-    org: Prairie Research Institute, University of Illinois Urbana-Champaign
-    location: Champaign, IL
-    start: Oct 2025
-    end: Present
-    tracks: [science, engineering, data]
+- id: epistemion
+  title: Co-Founder
+  org: Epistemion LLC
+  url: https://epistemion.com
+  location: Champaign, IL
+  start: 2025-09
+  end: present
+  bullets:
+  - id: ep-cofounded
+    text: Co-founded an industrial-automation and agentic-AI firm that builds control-system software, dashboards, and custom web and mobile apps for clients nationwide.
+    tracks: [analytical, plasma, founder]
+    rank: {analytical: 1, plasma: 1, founder: 1}
+    variants:
+      plasma: Co-founded an industrial-automation and agentic-AI firm that builds control-system software, dashboards and custom apps for clients nationwide.
+      founder: Co-founded a firm that builds control-system software, dashboards, and custom web and mobile apps for clients nationwide.
+  - id: ep-apps
+    text: 'Built four apps: WaterLog DSR (field-service platform for water treatment, live in a client pilot), plus Adversaria ELN (lab notebook; early users report 15–25% faster discovery), Cozy Prose (writing) and Frostfire (contrast-therapy tracking), all coming soon.'
+    tracks: [water, scisoft, data, ai, fullstack, founder, biochem]
+    rank: {water: 1, scisoft: 1, data: 1, ai: 2, fullstack: 1, founder: 4, biochem: 1}
+    variants:
+      water: Built WaterLog DSR, a field-service platform for water-treatment companies, live in a client pilot.
+      scisoft: Built four apps, including Adversaria ELN (lab notebook, coming soon; early users report 15–25% faster discovery) and WaterLog DSR (water-treatment field service, live in a client pilot).
+      data: Built WaterLog DSR, a field-service platform for water treatment that is live in a client pilot.
+      ai: 'Built four apps: WaterLog DSR, a field-service platform live in a client pilot, plus Adversaria ELN, Cozy Prose and Frostfire, all coming soon.'
+      fullstack: 'Built four apps: WaterLog DSR (Flutter, React, Node.js, PostgreSQL; live in a client pilot), plus Adversaria ELN, Cozy Prose and Frostfire (Flutter, Firebase; all coming soon).'
+      founder: 'Built four apps: WaterLog DSR, live in a client pilot, plus Adversaria ELN, Cozy Prose and Frostfire, all coming soon.'
+      biochem: Built Adversaria ELN, an electronic lab notebook for solo researchers and small labs (coming soon). Early users report 15–25% faster discovery.
+  - id: ep-ai-systems
+    # TODO(Mark): how many agent systems are in production, and what does one of them do?
+    text: Architect production systems with AI built in, including multi-agent architectures, governed build and validation pipelines, and automation tools for research and enterprise clients.
+    tracks: [scisoft, data, ai, fullstack]
+    rank: {scisoft: 3, data: 2, ai: 1, fullstack: 4}
+    variants:
+      scisoft: Architect production systems with AI built in, including multi-agent architectures and governed build and validation pipelines.
+      data: Architect production systems with AI built in, including governed build and validation pipelines.
+      ai: 'Architect production systems with AI built in: multi-agent architectures, governed build and validation pipelines, and automation tools for research and enterprise clients.'
+      fullstack: Architect production systems with AI built in, including multi-agent architectures and governed build and validation pipelines.
+  - id: ep-devops
+    # TODO(Mark): how many Mac minis are in the cluster?
+    text: Run DevOps and infrastructure, including a distributed Mac mini compute cluster, Git-based CI/CD and local AI compute environments.
+    tracks: [scisoft, ai, fullstack]
+    rank: {scisoft: 4, ai: 3, fullstack: 3}
+    variants:
+      ai: 'Run the infrastructure: a distributed Mac mini compute cluster, Git-based CI/CD and local AI compute environments.'
+      fullstack: Run Git-based CI/CD, a distributed Mac mini compute cluster and local AI compute environments.
+  - id: ep-lead-dev
+    text: Acting lead developer. Set technical direction, architecture and code standards across client and internal products.
+    tracks: [scisoft, plasma, ai, fullstack, founder]
+    rank: {scisoft: 2, plasma: 2, ai: 4, fullstack: 2, founder: 5}
+    variants:
+      ai: Acting lead developer. Set architecture and code standards across client and internal products.
+      fullstack: Set technical direction, architecture and code standards as acting lead developer, across client and internal products.
+  - id: ep-cfo
+    text: Acting CFO. Handle financial operations, capital structure and financial modeling.
+    tracks: [founder]
+    rank: {founder: 3}
+  - id: ep-bizdev
+    text: Lead business development and strategic partnerships, including a joint-venture AI-agent product.
+    tracks: [founder]
+    rank: {founder: 2}
+  tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder, biochem, fitness]
+- id: uiuc-specialist
+  title: Scientific Specialist
+  org: Institutional Water Treatment, Illinois Sustainable Technology Center, Prairie Research Institute, University of Illinois Urbana-Champaign
+  location: Champaign, IL
+  start: 2022-08
+  end: present
+  projects:
+  - id: iwt
+    name: Institutional Water Treatment program
+    start: 2022-08
+    end: present
     bullets:
-      - text: Set strategy and technical roadmaps for plasma-based chemical synthesis — arc and glow discharges, catalysts and novel reaction pathways for CO₂ utilization and amino-acid production.
-        tracks: [science, engineering]
-      - text: Helped design a more efficient plasma reactor that boosted CO₂-to-CO conversion by 5%; co-authored the resulting paper in Plasma Chemistry and Plasma Processing (2026).
-        tracks: [science]
-      - text: Designed, built and tested multiple plasma reactors — geometry, catalyst integration and custom fixtures — with reactor-design changes raising conversion by 5%.
-        tracks: [engineering]
-      - text: Developed the pulsed Joule-heating system for a National Energy Technology Laboratory (NETL) project — reactor design, timing circuits and pulsed power supplies — getting it running so the science team could measure efficiencies.
-        tracks: [engineering]
-      - text: Developed C-SPARK, software for identifying plasma surface-chemistry reactions during exploratory analysis.
-        tracks: [science, data]
-      - text: Mentor master’s and undergraduate students in plasma experiments, instrumentation and analysis.
-        tracks: [science]
-      - text: Built and validated plasma modeling tools (Python, C#, JavaScript) covering fluid dynamics, heat transfer and electromagnetic behavior to predict reactor regimes and speed up iteration.
-        tracks: [engineering, data, science]
-      - text: Lead hands-on experiments, systematically optimizing power, flow rates and catalysts with data-driven parameter studies.
-        tracks: [science, data]
-      - text: Coordinate timelines and cross-functional teams of chemists and engineers; maintain rigorous safety protocols and documentation for high-energy plasma work.
-        tracks: [science, engineering, data]
-
-  - title: Co-Founder
-    org: Epistemion LLC
-    url: https://epistemion.com
-    location: Champaign, IL
-    start: Sep 2025
-    end: Present
-    tracks: [data, engineering, science]
+    - id: iwt-field
+      # TODO(Mark): do you have a number for a treatment result, such as chemical, water or energy saved, or fewer out-of-range readings?
+      # TODO(Mark): about how many site visits do you run per year?
+      text: Run field chemistry (sampling, on-site testing and treatment optimization) across 43+ water-treatment sites, including prisons, data centers and IDOT facilities. Hold Illinois DOC security clearance.
+      tracks: [water, analytical, data, plasma, biochem]
+      rank: {water: 1, analytical: 5, data: 3, plasma: 15, biochem: 1}
+      variants:
+        water: 'Run field chemistry at 43+ sites, including prisons, data centers and IDOT facilities: sampling, on-site testing and treatment optimization. Hold Illinois DOC security clearance.'
+        data: 'Collect the field data too: sampling, on-site testing and treatment optimization across 43+ sites, including prisons, data centers and IDOT facilities.'
+        plasma: Run sampling, on-site testing and treatment optimization across 43+ water-treatment sites.
+        biochem: Run sampling, on-site testing and treatment optimization across 43+ water-treatment sites.
+    - id: iwt-dsr
+      # TODO(Mark): exact number of reports a year, in place of 'several hundred'?
+      text: Built and deployed IWT-DSR, a statewide multi-platform app (Flutter/Dart, Python, ML) that six field chemists use for several hundred reports a year. It cut time per site visit 25–50% and reporting time 50%+.
+      tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder]
+      rank: {water: 2, scisoft: 1, analytical: 7, data: 2, plasma: 16, ai: 1, fullstack: 1, founder: 2}
+      variants:
+        water: Built and deployed IWT-DSR, a statewide reporting app six field chemists use for several hundred reports a year. It cut time per site visit 25–50% and reporting time 50%+.
+        analytical: Built IWT-DSR, the statewide reporting app six field chemists use for several hundred reports a year. It cut reporting time 50%+.
+        plasma: Built and deployed IWT-DSR, the reporting app six field chemists use statewide. It cut reporting time 50%+.
+        ai: Built and deployed IWT-DSR, a statewide app (Flutter/Dart, Python, ML) that six field chemists use for several hundred reports a year. It cut reporting time 50%+ and time per site visit 25–50%.
+        fullstack: Built and deployed IWT-DSR, a statewide multi-platform app (Flutter/Dart, Python, ML) for several hundred reports a year. It cut time per site visit 25–50% and reporting time 50%+.
+        founder: Built and deployed IWT-DSR, a statewide reporting app that six field chemists use for several hundred reports a year. It cut time per site visit 25–50% and reporting time 50%+.
+    - id: iwt-database
+      # TODO(Mark): how many reports or records are in the database?
+      # TODO(Mark): OCR accuracy or error rate, if measured?
+      text: Led the effort to digitize 50+ years of records (1970s to present) from handwritten, Word, Excel and PDF sources into a searchable research database, using AI-powered OCR and Python pipelines.
+      tracks: [water, scisoft, analytical, data, ai, fullstack, biochem]
+      rank: {water: 3, scisoft: 2, analytical: 8, data: 1, ai: 2, fullstack: 2, biochem: 2}
+      variants:
+        water: Led the effort to digitize 50+ years of water records into one searchable research database.
+        scisoft: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF records into a searchable research database, using AI-powered OCR and Python pipelines.
+        data: Led the effort to digitize 50+ years of water-treatment records (1970s to present). Python pipelines and AI-powered OCR turn handwritten, Word, Excel and PDF reports into one searchable research database.
+        ai: Led the effort to turn 50+ years of handwritten, Word, Excel and PDF records into a searchable research database, using AI-powered OCR and Python pipelines.
+        fullstack: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF records into a searchable database, using AI-powered OCR and Python pipelines.
+    - id: iwt-fixtures
+      text: Built field solutions with mechanical and industrial engineers, including custom sampling tools, sensor mounts, flow-control fixtures and automated data-logging rigs for high-pressure, high-flow systems.
+      tracks: [water, scisoft, analytical, plasma]
+      rank: {water: 4, scisoft: 4, analytical: 6, plasma: 14}
+      variants:
+        water: Built sampling tools, sensor mounts, flow-control fixtures and data-logging rigs with mechanical and industrial engineers for high-pressure, high-flow systems.
+        scisoft: Built automated data-logging rigs, sensor mounts and sampling tools with mechanical and industrial engineers for high-pressure, high-flow systems.
+        analytical: Built custom sampling tools, sensor mounts, flow-control fixtures and automated data-logging rigs for high-pressure, high-flow systems, working with mechanical and industrial engineers.
+        plasma: Built sampling tools, sensor mounts, flow-control fixtures and automated data-logging rigs for high-pressure, high-flow water systems, working with mechanical and industrial engineers.
+    - id: iwt-lead
+      # TODO(Mark): how many people are on the R&D team?
+      text: Lead project manager for an operations overhaul. Started and lead an internal R&D team for data tools, automation and applied chemistry.
+      tracks: [water, scisoft, ai, fullstack, founder]
+      rank: {water: 5, scisoft: 3, ai: 3, fullstack: 3, founder: 1}
+      variants:
+        water: Started and lead an internal R&D team for data tools, automation and applied chemistry.
+        scisoft: Started and lead an internal R&D team for data tools, automation and applied chemistry.
+        ai: Started and lead an internal R&D team for data tools, automation and applied chemistry.
+        fullstack: Started and lead an internal R&D team for data tools, automation and applied chemistry.
+  - id: doe
+    name: DOE CO₂-capture pilot test lab, DE-FE0031581 (Springfield, IL)
+    start: 2025-02
+    end: present
     bullets:
-      - text: Co-founded an industrial-automation and agentic-AI firm delivering control-system software, dashboards, custom web/mobile apps and technical consulting to clients nationwide.
-        tracks: [data, engineering, science]
-      - text: Built four apps — WaterLog DSR (field-service platform for water treatment, live in a client pilot); Adversaria ELN (lab notebook; early users report 15–25% faster discovery), Cozy Prose (writing) and Frostfire (contrast-therapy tracking), all coming soon — and contributed to other Epistemion products.
-        tracks: [data, engineering]
-      - text: Architect production AI-integrated systems — multi-agent architectures, governed build/validation pipelines and automation tools for research and enterprise clients.
-        tracks: [data, engineering]
-      - text: Run DevOps and infrastructure, including a distributed Mac mini compute cluster, Git-based CI/CD and local AI compute environments.
-        tracks: [data, engineering]
-      - text: Acting lead developer — set technical direction, architecture and code standards across client and internal products.
-        tracks: [data, engineering]
-      - text: Acting CFO — financial operations, capital structure and financial modeling; lead business development and strategic partnerships, including a joint-venture AI-agent product.
-        tracks: [data]
-
-  - title: Consulting Specialist, Analytical Chemistry & Engineering
-    org: University of Illinois Urbana-Champaign
-    location: Springfield, IL
-    start: Feb 2025
-    end: Present
-    tracks: [science, engineering, data]
+    - id: doe-commission
+      text: Commissioned and optimized a pilot-scale test laboratory under DOE grant DE-FE0031581, evaluating Linde-BASF post-combustion CO₂-capture technology at a coal-fired power plant.
+      tracks: [analytical, plasma]
+      rank: {analytical: 2, plasma: 10}
+      variants:
+        plasma: Commissioned and optimized a pilot-scale test lab evaluating Linde-BASF post-combustion CO₂-capture technology at a coal-fired power plant.
+    - id: doe-recovery
+      text: Led the team that diagnosed an instrument failure that had stalled the whole project, then repaired equipment and validated analytical methods to get data flowing again.
+      tracks: [water, scisoft, analytical, plasma, founder, biochem]
+      rank: {water: 6, scisoft: 10, analytical: 1, plasma: 11, founder: 3, biochem: 3}
+      variants:
+        water: Led the team that diagnosed an instrument failure that had stalled the whole project, then repaired equipment and validated methods to get data flowing again.
+        plasma: Led the team that diagnosed an instrument failure that had stalled the whole project. Repaired equipment and validated analytical methods to get data flowing again.
+        founder: Led the team that found and fixed an instrument failure that had stalled a whole DOE pilot project.
+    - id: doe-software
+      text: Led a cross-functional team to steady-state operations and built custom software for data analysis and reporting tied to real-time plant conditions.
+      tracks: [scisoft, analytical, data, plasma, fullstack]
+      rank: {scisoft: 9, analytical: 3, data: 4, plasma: 12, fullstack: 4}
+      variants:
+        scisoft: Built custom software for data analysis and reporting tied to real-time plant conditions, and led a cross-functional team to steady-state operations.
+        data: Built custom software for data analysis and reporting tied to real-time plant conditions.
+        plasma: Led a cross-functional team to steady-state operations. Built custom software for data analysis and reporting tied to real-time plant conditions.
+        fullstack: Built custom software for data analysis and reporting tied to real-time plant conditions.
+    - id: doe-reports
+      text: Delivered technical reports and advised plant engineers on data interpretation, process optimization and troubleshooting.
+      tracks: [analytical, plasma, biochem]
+      rank: {analytical: 4, plasma: 13, biochem: 4}
+  - id: plasma
+    name: Plasma chemistry research
+    start: 2025-10
+    end: present
     bullets:
-      - text: Commissioned and optimized a pilot-scale test laboratory under DOE grant DE-FE0031581, evaluating Linde-BASF post-combustion CO₂-capture technology at a coal-fired power plant.
-        tracks: [science, engineering, data]
-      - text: Led the team that diagnosed an instrument failure that had stalled the entire project, then repaired equipment and validated analytical methods to get data flowing again.
-        tracks: [science, engineering]
-      - text: Led a cross-functional team to steady-state operations, building custom software for data analysis and reporting aligned with real-time plant conditions.
-        tracks: [engineering, data]
-      - text: Delivered technical reports and consulted plant engineers on data interpretation, process optimization and troubleshooting.
-        tracks: [science, engineering, data]
-
-  - title: Scientific Specialist
-    org: Illinois Sustainable Technology Center, Prairie Research Institute
-    location: Urbana-Champaign, IL
-    start: Aug 2022
-    end: Present
-    tracks: [science, engineering, data]
-    bullets:
-      - text: Built and deployed IWT-DSR, a statewide multi-platform app (Flutter/Dart, Python, ML) used by six field chemists for several hundred reports a year — cutting time per site visit 25–50% and reporting time 50%+.
-        tracks: [data, engineering]
-      - text: Led a data-modernization initiative digitizing 50+ years of records (1970s–present) from handwritten, Word, Excel and PDF sources using AI-powered OCR and Python pipelines into a searchable research database.
-        tracks: [data, engineering]
-      - text: Engineered field solutions alongside mechanical and industrial engineers — custom sampling tools, sensor mounts, flow-control fixtures and automated data-logging rigs for high-pressure, high-flow systems.
-        tracks: [engineering]
-      - text: Conduct field chemistry — sampling, on-site testing and treatment optimization — across 43+ water-treatment sites and facilities, including prisons, data centers and IDOT sites; hold Illinois DOC security clearance.
-        tracks: [science, engineering]
-      - text: Lead project manager for an operations overhaul; initiated and lead an internal R&D team for data tools, automation and applied chemistry.
-        tracks: [science, engineering, data]
-
-  - title: Founder & Personal Trainer
-    org: Approachable Fitness (closed 2026)
-    location: Urbana-Champaign, IL
-    start: Feb 2019
-    end: Mar 2026
+    - id: pl-strategy
+      text: Set strategy and technical roadmaps for plasma-based chemical synthesis, covering arc and glow discharges, catalysts and new reaction pathways for CO₂ utilization and amino-acid production.
+      tracks: [plasma, biochem]
+      rank: {plasma: 7, biochem: 5}
+      variants:
+        plasma: 'Set the technical roadmap for plasma-based synthesis: arc and glow discharges, catalysts, and new reaction pathways for CO₂ utilization and amino-acid production.'
+        biochem: Set technical roadmaps for plasma-based synthesis, including new reaction pathways for amino-acid production and CO₂ utilization.
+    - id: pl-paper
+      # TODO(Mark): is the 5% gain in CO₂-to-CO conversion relative or in percentage points, and what was the baseline?
+      text: Helped design a more efficient plasma reactor that raised CO₂-to-CO conversion by 5%, and co-authored the resulting paper in Plasma Chemistry and Plasma Processing (2026).
+      tracks: [analytical, plasma]
+      rank: {analytical: 9, plasma: 2}
+      variants:
+        plasma: Helped design a more efficient plasma reactor that raised CO₂-to-CO conversion by 5%. Co-authored the resulting paper in Plasma Chemistry and Plasma Processing (2026).
+    - id: pl-reactors
+      # TODO(Mark): how many plasma reactors have you designed and built?
+      text: Designed, built and tested multiple plasma reactors, including geometry, catalyst integration and custom fixtures.
+      tracks: [plasma]
+      rank: {plasma: 1}
+    - id: pl-joule
+      # TODO(Mark): what peak power, pulse width or temperature did the Joule-heating system reach?
+      text: Developed the pulsed Joule-heating system for a National Energy Technology Laboratory (NETL) project (reactor design, timing circuits and pulsed power supplies) and got it running so the science team could measure efficiencies.
+      tracks: [scisoft, analytical, plasma]
+      rank: {scisoft: 7, analytical: 11, plasma: 3}
+      variants:
+        scisoft: Developed the pulsed Joule-heating system for a National Energy Technology Laboratory (NETL) project, including reactor design, timing circuits and pulsed power supplies.
+        plasma: Developed the pulsed Joule-heating system for a National Energy Technology Laboratory (NETL) project. Got it running so the science team could measure efficiencies.
+    - id: pl-cspark
+      # TODO(Mark): how many reactions or species does C-SPARK cover, who uses it, and what language is it written in?
+      text: Developed C-SPARK, software that identifies plasma surface-chemistry reactions during exploratory analysis.
+      tracks: [scisoft, plasma]
+      rank: {scisoft: 5, plasma: 4}
+    - id: pl-mentor
+      # TODO(Mark): how many students have you mentored?
+      text: Mentor master’s and undergraduate students in plasma experiments, instrumentation and analysis.
+      tracks: [analytical, plasma, biochem]
+      rank: {analytical: 12, plasma: 8, biochem: 6}
+    - id: pl-modeling
+      # TODO(Mark): how closely did the models match measured results?
+      text: Built and validated plasma modeling tools (Python, C#, JavaScript) covering fluid dynamics, heat transfer and electromagnetic behavior, to predict reactor regimes and speed up iteration.
+      tracks: [scisoft, plasma]
+      rank: {scisoft: 6, plasma: 5}
+      variants:
+        scisoft: Built and validated plasma modeling tools in Python, C# and JavaScript. They cover fluid dynamics, heat transfer and electromagnetic behavior, and predict reactor regimes.
+        plasma: Built and validated plasma modeling tools in Python, C# and JavaScript. They cover fluid dynamics, heat transfer and electromagnetics, predict reactor regimes and speed up iteration.
+    - id: pl-experiments
+      text: Lead hands-on experiments that tune power, flow rates and catalysts through data-driven parameter studies.
+      tracks: [scisoft, analytical, plasma]
+      rank: {scisoft: 8, analytical: 10, plasma: 6}
+      variants:
+        plasma: Lead hands-on parameter studies that tune power, flow rates and catalysts.
+    - id: pl-safety
+      text: Coordinate timelines across chemists and engineers, and keep safety protocols and documentation for high-energy plasma work.
+      tracks: [plasma, biochem]
+      rank: {plasma: 9, biochem: 7}
+      variants:
+        plasma: Coordinate timelines across chemists and engineers, and maintain the safety protocols for high-energy plasma work.
+        biochem: Keep safety protocols and documentation for high-energy plasma work.
+  tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder, biochem]
+- id: uiuc-research
+  title: Research Specialist
+  org: University of Illinois Urbana-Champaign
+  location: Urbana-Champaign, IL
+  start: 2019-10
+  end: 2022-08
+  bullets:
+  - id: rs-p450
+    # TODO(Mark): which P450 enzymes did you work with, in what expression system, and which purification and assay methods?
+    text: Expressed, purified and characterized mammalian cytochrome P450 enzymes and ran metabolism studies. Synthesized and characterized sensitive lipid molecules.
+    tracks: [analytical, plasma, biochem]
+    rank: {analytical: 3, plasma: 2, biochem: 1}
+  - id: rs-chiral
+    # TODO(Mark): what technique and column did the chiral method use, and what resolution did it reach?
+    text: Developed a chiral separation method for lipid enantiomers.
+    tracks: [scisoft, analytical, plasma, biochem]
+    rank: {scisoft: 3, analytical: 2, plasma: 3, biochem: 2}
+  - id: rs-python
+    text: Analyzed biochemical data in Python and built automated workflows for synthesis characterization.
+    tracks: [scisoft, analytical, data, biochem]
+    rank: {scisoft: 1, analytical: 4, data: 1, biochem: 4}
+  - id: rs-labmove
+    # TODO(Mark): how many students did you train, and how long did the Georgia Tech move take?
+    text: Managed lab operations, including instrument repair, student training and the lab’s relocation from UIUC to Georgia Tech.
+    tracks: [analytical, plasma, biochem]
+    rank: {analytical: 5, plasma: 4, biochem: 6}
+    variants:
+      biochem: Managed lab operations, trained students, and ran the lab’s relocation from UIUC to Georgia Tech.
+  - id: rs-repair
+    # TODO(Mark): how many instruments did you repair or rebuild, and which makes or models?
+    text: Repaired and rebuilt scientific instruments, from HPLC setups to mass spectrometers.
+    tracks: [water, scisoft, analytical, plasma, biochem]
+    rank: {water: 1, scisoft: 2, analytical: 1, plasma: 1, biochem: 5}
+  - id: rs-papers
+    text: Co-authored peer-reviewed papers in Biochemistry and JCI Insight.
+    tracks: [scisoft, analytical, plasma, biochem]
+    rank: {scisoft: 4, analytical: 6, plasma: 5, biochem: 3}
+    variants:
+      biochem: 'Co-authored two 2022 papers: one in Biochemistry on cannabigerol metabolites made by human P450s, and one in JCI Insight on estrogen metabolites and uterine pain in mice.'
+  tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder, biochem]
+- id: approachable
+  title: Founder & Personal Trainer
+  org: Approachable Fitness (closed 2026)
+  location: Urbana-Champaign, IL
+  start: 2019-02
+  end: 2026-03
+  bullets:
+  - id: af-founded
+    # TODO(Mark): about how many clients did you coach over the seven years?
+    text: Founded and ran a personal training business centered on each client’s goals, “big” or “small.”
+    tracks: [founder, fitness]
+    rank: {founder: 1, fitness: 1}
+    variants:
+      fitness: Founded and ran a personal training business built around each client’s own goals, “big” or “small.”
+  - id: af-results
+    # TODO(Mark): over what time period did the 30+ lb fat loss and 10–20 lb muscle gains happen?
+    text: Coached clients aged 13 to 70+ with individual programs. Standout results include 30+ lb of fat loss and 10–20 lb gains in muscle mass.
     tracks: [fitness]
-    bullets:
-      - text: Founded and ran a personal training business centered on each client’s goals, “big” or “small.”
-        tracks: [fitness]
-      - text: Coached clients aged 13 to 70+ with individualized programming — standout results include 30+ lb fat loss and 10–20 lb gains in muscle mass.
-        tracks: [fitness]
-      - text: Built my own Python workout-planning app to design client programs — my first software project.
-        tracks: [fitness, data]
+    rank: {fitness: 2}
+  - id: af-app
+    text: Built my own Python workout-planning app to design client programs. It was my first software project.
+    tracks: [founder, fitness]
+    rank: {founder: 2, fitness: 3}
+    variants:
+      fitness: Built my own Python app to plan client workouts. It was my first software project.
+  tracks: [founder, fitness]
+- id: aardsma
+  title: Chemistry Technician
+  org: Aardsma Research & Publishing
+  location: Loda, IL
+  start: 2017-03
+  end: 2019-09
+  bullets:
+  - id: aa-synthesis
+    text: Ran chemical synthesis and HPLC/MS analysis, maintained instruments and improved analytical workflows.
+    tracks: [scisoft, analytical, plasma, biochem]
+    rank: {scisoft: 1, analytical: 1, plasma: 1, biochem: 1}
+  - id: aa-inventory
+    text: Managed inventory and lab organization. Analyzed and reported research data.
+    tracks: [analytical, biochem]
+    rank: {analytical: 2, biochem: 2}
+  tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder, biochem]
+- id: isotech
+  title: Analytical Chemist
+  org: Isotech Laboratories, Inc.
+  location: Champaign, IL
+  start: 2016-06
+  end: 2017-03
+  bullets:
+  - id: is-isotopes
+    text: Isolated hydrocarbons and measured isotope ratios by mass spectrometry. Developed and edited GC methods.
+    tracks: [water, scisoft, analytical, data, plasma, biochem]
+    rank: {water: 1, scisoft: 1, analytical: 1, data: 1, plasma: 1, biochem: 1}
+    variants:
+      water: Measured isotope ratios by mass spectrometry. Developed and edited GC methods.
+      data: Measured isotope ratios by mass spectrometry and developed GC methods.
+  - id: is-tracking
+    # TODO(Mark): about how many samples a week did you handle at Isotech?
+    text: Tracked samples through the analytical workflow and kept instruments calibrated.
+    tracks: [analytical, biochem]
+    rank: {analytical: 2, biochem: 2}
+  tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder, biochem]
 
-  - title: Research Specialist
-    org: University of Illinois Urbana-Champaign
-    location: Urbana-Champaign, IL
-    start: Oct 2019
-    end: Aug 2022
-    tracks: [science, engineering, data]
-    bullets:
-      - text: Expressed, purified and characterized mammalian cytochrome P450 enzymes and ran metabolism studies; synthesized and characterized sensitive lipid molecules.
-        tracks: [science]
-      - text: Developed a chiral separation method for lipid enantiomers.
-        tracks: [science]
-      - text: Analyzed biochemical data in Python and built automated workflows for synthesis characterization.
-        tracks: [science, data]
-      - text: Managed lab operations — instrument repair, student training and project management of the lab’s relocation from UIUC to Georgia Tech.
-        tracks: [science, engineering]
-      - text: Repaired and rebuilt scientific instruments, from HPLC setups to mass spectrometers.
-        tracks: [engineering]
-      - text: Co-authored peer-reviewed publications in Biochemistry and JCI Insight.
-        tracks: [science, data]
-
-  - title: Chemistry Technician
-    org: Aardsma Research & Publishing
-    location: Loda, IL
-    start: Mar 2017
-    end: Sep 2019
-    tracks: [science, engineering]
-    bullets:
-      - text: Performed chemical synthesis and HPLC/MS analysis; maintained instruments and optimized analytical workflows.
-        tracks: [science, engineering]
-      - text: Managed inventory and lab organization; analyzed and reported research data.
-        tracks: [science]
-
-  - title: Analytical Chemist
-    org: Isotech Laboratories, Inc.
-    location: Champaign, IL
-    start: Jun 2016
-    end: Mar 2017
-    tracks: [science]
-    bullets:
-      - text: Isolated hydrocarbons and measured isotope ratios by mass spectrometry; developed and edited GC methods.
-        tracks: [science]
-      - text: Tracked samples through the analytical workflow and kept instruments calibrated.
-        tracks: [science]
-
+# Shown in the Everything view. Tailored resumes use their own `skills` list above.
 skills:
-  - group: Science
-    tracks: [science]
-    items: [HPLC, GC-MS, LC-MS, UV-Vis, Isotope-ratio MS, Plasma chemistry, Plasma diagnostics, Protein expression & purification, Lipid synthesis, Method validation, QA/QC]
-  - group: Engineering
-    tracks: [engineering]
-    items: [Reactor design, Prototyping & fabrication, Fluid & heat-transfer modeling, Electromagnetic modeling, Water treatment systems, Troubleshooting, SolidWorks, MathCAD, MATLAB]
-  - group: Data & Software
-    tracks: [data, engineering]
-    items: [Python, SQL, C#, C++, Flutter/Dart, JavaScript, Jupyter, pandas / SciPy, Dash & Plotly, Machine learning, LLMs & agentic AI, Git & CI/CD]
-  - group: Leadership
-    tracks: [science, engineering, data, fitness]
-    items: [Project management, Team leadership, Lab management, Business development, Technical writing, Public speaking]
-  - group: Coaching
-    tracks: [fitness]
-    items: [Personal training, Program design, Client goal-setting, Motivation & accountability, Strength & conditioning]
+- group: Science
+  tracks: [water, scisoft, analytical, plasma, biochem]
+  items: [HPLC, GC-MS, LC-MS, UV-Vis, Isotope-ratio MS, Plasma chemistry, Plasma diagnostics, Protein expression & purification, Lipid synthesis, Method validation, QA/QC]
+- group: Engineering
+  tracks: [water, plasma]
+  items: [Reactor design, Prototyping & fabrication, Fluid & heat-transfer modeling, Electromagnetic modeling, Water treatment systems, Troubleshooting, SolidWorks, MathCAD, MATLAB]
+- group: Data & Software
+  tracks: [scisoft, data, ai, fullstack, founder]
+  items: [Python, SQL, C#, C++, Flutter/Dart, JavaScript, Jupyter, pandas / SciPy, Dash & Plotly, Machine learning, LLMs & agentic AI, Git & CI/CD]
+- group: Leadership
+  tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder, biochem, fitness]
+  items: [Project management, Team leadership, Lab management, Business development, Technical writing, Public speaking]
+- group: Coaching
+  tracks: [fitness]
+  items: [Personal training, Program design, Client goal-setting, Motivation & accountability, Strength & conditioning]
 
 publications:
-  - title: "Plasma–Surface Interactions in KOH-Activated Carbon Foams for CO₂ Capture and Carbon-Mediated CO Formation"
-    venue: Plasma Chemistry and Plasma Processing
-    year: 2026
-    url: https://doi.org/10.1007/s11090-026-10696-y
-  - title: "Metabolites of Cannabigerol Generated by Human Cytochrome P450s Are Bioactive"
-    venue: Biochemistry
-    year: 2022
-    url: https://pubmed.ncbi.nlm.nih.gov/36223199/
-  - title: "Estrogen metabolites increase nociceptor hyperactivity in a mouse model of uterine pain"
-    venue: JCI Insight
-    year: 2022
-    url: https://pubmed.ncbi.nlm.nih.gov/35420999/
-  - title: "Omega-3 Endocannabinoid Epoxide Enantiomers Formed by Human Cytochrome P450s Are Bioactive"
-    venue: Manuscript in preparation
+- title: Plasma–Surface Interactions in KOH-Activated Carbon Foams for CO₂ Capture and Carbon-Mediated CO Formation
+  venue: Plasma Chemistry and Plasma Processing
+  year: 2026
+  url: https://doi.org/10.1007/s11090-026-10696-y
+  tracks: [scisoft, analytical, plasma, biochem]
+  rank: {scisoft: 1, analytical: 1, plasma: 1, biochem: 4}
+- title: Metabolites of Cannabigerol Generated by Human Cytochrome P450s Are Bioactive
+  venue: Biochemistry
+  year: 2022
+  url: https://pubmed.ncbi.nlm.nih.gov/36223199/
+  tracks: [scisoft, analytical, plasma, biochem]
+  rank: {scisoft: 2, analytical: 2, plasma: 2, biochem: 1}
+- title: Estrogen metabolites increase nociceptor hyperactivity in a mouse model of uterine pain
+  venue: JCI Insight
+  year: 2022
+  url: https://pubmed.ncbi.nlm.nih.gov/35420999/
+  tracks: [scisoft, analytical, plasma, biochem]
+  rank: {scisoft: 3, analytical: 3, plasma: 3, biochem: 2}
+- title: Omega-3 Endocannabinoid Epoxide Enantiomers Formed by Human Cytochrome P450s Are Bioactive
+  venue: Manuscript in preparation
+  tracks: [analytical, biochem]
+  rank: {analytical: 4, biochem: 3}
 
 talks:
-  - title: "From Concept to Deployment: Building a Custom Water Testing Application for IWT"
-    venue: Prairie Research Institute
-    year: 2026
-    tracks: [data, engineering]
-  - title: "AI for Water Intelligence (four-part series)"
-    venue: Illinois State Water Survey
-    year: 2026
-    tracks: [data, science]
-  - title: "CO₂ Capture and CO Conversion Using KOH-Activated Carbon Foams under DC-Arc Plasma"
-    venue: PRI Lightning Talks
-    year: 2026
-    tracks: [science, engineering]
-  - title: "Water Line: Enterprise Database Synthesis for Data-Driven Water Treatment Management"
-    venue: PRI Lightning Talks
-    year: 2026
-    tracks: [data]
+- title: 'From Concept to Deployment: Building a Custom Water Testing Application for IWT'
+  venue: Prairie Research Institute
+  year: 2026
+  tracks: [water, scisoft, fullstack]
+- title: AI for Water Intelligence (four-part series)
+  venue: Illinois State Water Survey
+  year: 2026
+  tracks: [water, scisoft, ai]
+- title: CO₂ Capture and CO Conversion Using KOH-Activated Carbon Foams under DC-Arc Plasma
+  venue: PRI Lightning Talks
+  year: 2026
+  tracks: [analytical, plasma]
+- title: 'Water Line: Enterprise Database Synthesis for Data-Driven Water Treatment Management'
+  venue: PRI Lightning Talks
+  year: 2026
+  tracks: [scisoft, data]
 
 education:
-  - degree: B.S. Chemistry
-    school: Greenville University
-    years: 2013 – 2015
-    tracks: [science, engineering, data, fitness]
-  - degree: A.S. General Studies
-    school: Parkland College
-    years: 2008 – 2012
-    tracks: [science, engineering, data, fitness]
-  - degree: "Graduate coursework: Plasma & Fusion Science (2025), Modeling of Nuclear Energy Systems (2022), Differential Equations (2020)"
-    school: University of Illinois Urbana-Champaign
-    tracks: [science, engineering, data]
-  - degree: "Coursework: Symbolic Logic, Early Modern Philosophy (2023), Logic & Reasoning (2022)"
-    school: University of Illinois Urbana-Champaign
-    tracks: [data]
+- degree: B.A. Chemistry
+  school: Greenville University
+  years: 2013 – 2015
+  tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder, biochem, fitness]
+  rank: {water: 1, scisoft: 2, analytical: 1, data: 1, plasma: 2, ai: 1, fullstack: 1, founder: 1, biochem: 1, fitness: 1}
+- degree: A.S. General Studies
+  school: Parkland College
+  years: 2008 – 2012
+  tracks: [analytical, plasma, fitness]
+  rank: {analytical: 3, plasma: 3, fitness: 2}
+- degree: 'Graduate coursework: Plasma & Fusion Science (2025), Modeling of Nuclear Energy Systems (2022), Differential Equations (2020)'
+  school: University of Illinois Urbana-Champaign
+  tracks: [scisoft, analytical, plasma, biochem]
+  rank: {scisoft: 1, analytical: 2, plasma: 1, biochem: 2}
+- degree: 'Coursework: Symbolic Logic, Early Modern Philosophy (2023), Logic & Reasoning (2022)'
+  school: University of Illinois Urbana-Champaign
+  tracks: []
+  rank: {}
 
+# TODO(Mark): certifications: NASM-CPT and CPR & AED are both listed as 2023–2025. Have you renewed either one?
 certifications:
-  - { name: Google Data Analytics, org: Google / Coursera, year: 2025, tracks: [data] }
-  - { name: Partial Differential Equations, org: Udemy, year: 2025, tracks: [engineering, data, science] }
-  - { name: Differential Equations, org: Udemy, year: 2025, tracks: [engineering, data] }
-  - { name: Linear Algebra, org: Udemy, year: 2024, tracks: [engineering, data] }
-  - { name: SQL for Data Science, org: UC Davis / Coursera, year: 2024, tracks: [data] }
-  - { name: Microsoft SQL Server Database Administration, org: Udemy, year: 2024, tracks: [data] }
-  - { name: C++ for Beginners, org: Udemy, year: 2023, tracks: [data] }
-  - { name: Certified Personal Trainer (NASM-CPT), org: NASM, year: 2023–2025, tracks: [fitness] }
-  - { name: CPR & AED, org: ASTI, year: 2023–2025, tracks: [fitness] }
+- name: Google Data Analytics
+  org: Google / Coursera
+  year: 2025
+  tracks: [scisoft, data, ai, founder]
+- name: Partial Differential Equations
+  org: Udemy
+  year: 2025
+  tracks: [scisoft, plasma]
+- name: Differential Equations
+  org: Udemy
+  year: 2025
+  tracks: [plasma]
+- name: Linear Algebra
+  org: Udemy
+  year: 2024
+  tracks: [scisoft, plasma]
+- name: SQL for Data Science
+  org: UC Davis / Coursera
+  year: 2024
+  tracks: [scisoft, data, ai, fullstack]
+- name: Microsoft SQL Server Database Administration
+  org: Udemy
+  year: 2024
+  tracks: [data, fullstack]
+- name: C++ for Beginners
+  org: Udemy
+  year: 2023
+  tracks: []
+- name: Certified Personal Trainer (NASM-CPT)
+  org: NASM
+  year: 2023–2025
+  tracks: [fitness]
+- name: CPR & AED
+  org: ASTI
+  year: 2023–2025
+  tracks: [fitness]
 
 athletics:
-  - { name: Brazilian jiu-jitsu, detail: "Purple belt under Jack McVicker; medals at IBJJF, Fuji and American Grappling events, gi and no-gi — including IBJJF silver (gi, blue belt)" }
-  - { name: Spartan Race, detail: "Beast (2020) and Sprint (2025) finisher" }
-  - { name: Savage Race, detail: "A race every year since 2018; 2024 Syndicate medal" }
+- name: Brazilian jiu-jitsu
+  detail: Purple belt under Jack McVicker; medals at IBJJF, Fuji and American Grappling events, gi and no-gi, including IBJJF silver (gi, blue belt)
+  tracks: [fitness]
+- name: Spartan Race
+  detail: Beast (2020) and Sprint (2025) finisher
+  tracks: [fitness]
+- name: Savage Race
+  detail: A race every year since 2018; 2024 Syndicate medal
+  tracks: [fitness]
 
 organizations:
-  - { name: Association of Water Technologies, role: Member, years: 2022 – present, tracks: [science, engineering] }
-  - { name: SAC Committee, Illinois State Water Survey, role: Committee member, years: 2023 – 2025, tracks: [science, engineering, data] }
+- name: Association of Water Technologies
+  role: Member
+  years: 2022 – present
+  tracks: [water, analytical]
+- name: SAC Committee, Illinois State Water Survey
+  role: Committee member
+  years: 2023 – 2025
+  tracks: [water]
 
 honors:
-  - { name: David Jones Persuasive Speech Contest — 3rd place, year: 2011 }
+- name: David Jones Persuasive Speech Contest — 3rd place
+  year: 2011
+

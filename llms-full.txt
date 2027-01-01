@@ -5,13 +5,20 @@ sitemap: false
 {%- assign r = site.data.resume -%}
 # Mark Eschbach II — full text
 
-> {{ r.views[0].summary }}
+> {{ r.everything.summary }}
 
+## Tailored resumes
+{% for t in r.resumes %}- {{ t.headline }}: {{ "/resume/" | append: t.id | append: "/" | absolute_url }}
+  {{ t.summary }}
+{% endfor %}
 ## Experience
 {% for j in r.experience %}
-### {{ j.title }} — {{ j.org }} ({{ j.location }}, {{ j.start }} – {{ j.end }})
+### {{ j.title }}, {{ j.org }} ({{ j.location }}, {% include resume-dates.html start=j.start end=j.end %})
 {% for b in j.bullets %}- {{ b.text }}
-{% endfor %}{% endfor %}
+{% endfor %}{% for p in j.projects %}
+#### Project: {{ p.name }} ({% include resume-dates.html start=p.start end=p.end %})
+{% for b in p.bullets %}- {{ b.text }}
+{% endfor %}{% endfor %}{% endfor %}
 ## Education
 {% for e in r.education %}- {{ e.degree }}, {{ e.school }}{% if e.years %} ({{ e.years }}){% endif %}
 {% endfor %}

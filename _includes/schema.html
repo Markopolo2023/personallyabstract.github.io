@@ -8,16 +8,17 @@
   "alternateName": "Mark Eschbach",
   "url": "{{ base }}/",
   "image": "{{ base }}/assets/img/hero.jpg",
-  "jobTitle": ["Co-Founder", "Plasma Chemistry Research Supervisor", "Scientific Specialist"],
+  "jobTitle": ["Co-Founder", "Scientific Specialist"],
   "description": "Multidisciplinary chemist, engineer and software developer; co-founder of Epistemion. A builder at heart.",
   "worksFor": [
     {"@id": "https://epistemion.com/#organization"},
-    {"@type": "Organization", "name": "Prairie Research Institute, University of Illinois Urbana-Champaign", "url": "https://prairie.illinois.edu"}
+    {"@type": "Organization", "name": "Institutional Water Treatment, Illinois Sustainable Technology Center, Prairie Research Institute, University of Illinois Urbana-Champaign", "url": "https://prairie.illinois.edu"}
   ],
   "alumniOf": [
     {"@type": "CollegeOrUniversity", "name": "Greenville University"},
     {"@type": "CollegeOrUniversity", "name": "Parkland College"}
   ],
+  "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.A. in Chemistry", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Greenville University"}},
   "homeLocation": {"@type": "Place", "name": "Champaign, Illinois, United States"},
   "knowsAbout": ["Analytical chemistry", "Plasma chemistry", "CO2 capture and utilization", "Water treatment", "Data engineering", "Python", "Flutter", "Machine learning", "Agentic AI", "Industrial automation", "Philosophy", "Personal training"],
   "sameAs": ["{{ site.author.linkedin }}", "{{ site.author.github }}", "https://epistemion.com"]
@@ -50,6 +51,13 @@
     ]}
     {%- elsif page.url == "/resume/" %},
     {"@type": "ProfilePage", "url": "{{ base }}/resume/", "name": "Résumé — Mark Eschbach II", "mainEntity": {"@id": "{{ base }}/#person"}}
+    {%- elsif page.layout == "resume-track" %},
+    {"@type": "ProfilePage", "url": "{{ page.url | absolute_url }}", "name": {{ page.title | append: " — Mark Eschbach II" | jsonify }}, "description": {{ page.description | jsonify }}, "mainEntity": {"@id": "{{ base }}/#person"}},
+    {"@type": "BreadcrumbList", "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ base }}/"},
+      {"@type": "ListItem", "position": 2, "name": "Résumé", "item": "{{ base }}/resume/"},
+      {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": "{{ page.url | absolute_url }}"}
+    ]}
     {%- elsif page.layout == "article" %},
     {
       "@type": "{% if page.section == 'projects' %}TechArticle{% else %}BlogPosting{% endif %}",

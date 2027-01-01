@@ -19,12 +19,14 @@
     menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 
-  // Resume track filter (Science / Engineering / Data / Fitness).
+  // Resume track filter. Old links such as /resume/#science map to the closest new track.
   var resume = document.querySelector('[data-resume]');
   if (resume) {
     var chips = resume.querySelectorAll('[data-set-filter]');
     var titleEl = resume.querySelector('[data-resume-title]');
+    var old = { science: 'analytical', engineering: 'plasma' };
     var apply = function (track, push) {
+      track = old[track] || track;
       var chip = resume.querySelector('[data-set-filter="' + track + '"]') || chips[0];
       track = chip.getAttribute('data-set-filter');
       resume.setAttribute('data-filter', track);
