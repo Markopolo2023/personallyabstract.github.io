@@ -16,7 +16,7 @@ resumes:
   label: Water treatment
   headline: Industrial Water Treatment Chemist
   max_pages: 1
-  summary: Field chemist for a statewide water-treatment program, working on boilers, cooling towers and closed loops at 43+ sites across prisons, data centers and IDOT facilities. I also built the reporting app our field chemists use on site visits, and I fix instruments when they break.
+  summary: Field chemist for a statewide water-treatment program, working on boilers, cooling towers and closed loops at 50 sites a year across prisons, data centers and IDOT facilities. I also built the reporting app our field chemists use on site visits, and I fix instruments when they break.
   section_order: [summary, highlights, experience, skills, talks, organizations, education]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: []
@@ -48,7 +48,7 @@ resumes:
   label: Analytical chemistry
   headline: Analytical Chemist & Instrumentation Specialist
   max_pages: 2
-  summary: Analytical chemist with 10+ years in research, commercial and field labs, working with HPLC, GC, LC-MS, UV-Vis and isotope-ratio mass spectrometry. I develop and validate methods, and I repair and rebuild the instruments they run on. I also write software for the data, including a tool that matches UV-Vis spectra against a standard library.
+  summary: Analytical chemist with 10+ years in research, commercial and field labs, working with HPLC, GC, LC-MS, UV-Vis and isotope-ratio mass spectrometry. I develop and validate methods, and I have repaired about 50 instruments, including HPLC-UV, IC and a GC-MS that I fully took apart and rebuilt. I also write software for the data, including a tool that matches UV-Vis spectra against a standard library.
   section_order: [summary, highlights, experience, skills, projects, publications, talks, education, organizations]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: [UV-Vis Spectral Matcher, Water-Line Database]
@@ -67,7 +67,7 @@ resumes:
   label: Data & water
   headline: Data Engineer & Scientist, Water and Environment
   max_pages: 1
-  summary: Chemist who builds the databases, pipelines and dashboards behind a statewide water-treatment program. I also sample and test water at 43+ sites, so I know how the numbers are collected before they reach a database.
+  summary: Chemist who builds the databases, pipelines and dashboards behind a statewide water-treatment program. I also sample and test water at 50 sites a year, so I know how the numbers are collected before they reach a database.
   section_order: [summary, highlights, experience, projects, skills, talks, certifications, education]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: [Water Data Dashboard]
@@ -82,7 +82,7 @@ resumes:
   label: Plasma & carbon R&D
   headline: Plasma & Carbon Utilization R&D
   max_pages: 2
-  summary: Chemist who designs, builds and tests plasma reactors for CO₂ utilization, along with the pulsed power circuits and modeling software behind them. I also commissioned a pilot-scale test lab for CO₂ capture at a coal-fired power plant, so I have worked on both capturing CO₂ and converting it. I repair my own instruments and write my own analysis tools.
+  summary: Chemist who has built 10 plasma reactors (gliding arc, spark and DBD designs), along with the pulsed power circuits and modeling software behind them. I also commissioned a pilot-scale test lab for CO₂ capture at a coal-fired power plant, so I have worked on both capturing CO₂ and converting it. I repair my own instruments and write my own analysis tools.
   section_order: [summary, highlights, experience, projects, skills, publications, talks, education, certifications]
   experience_order: [uiuc-specialist, epistemion, uiuc-research, aardsma, isotech]
   featured_projects: [Plasma Ammonia Synthesis Simulation]
@@ -99,7 +99,7 @@ resumes:
   label: Applied AI
   headline: Applied AI & Automation Engineer
   max_pages: 1
-  summary: Chemist and developer who builds AI systems for labs, field crews and industrial clients. Co-founded Epistemion, where I architect multi-agent systems with governed build and validation pipelines. I also do the field and lab work these tools are for, including water treatment at 43+ sites.
+  summary: Chemist and developer who builds AI systems for labs and field crews. Co-founded Epistemion, where I architect multi-agent systems with governed build and validation pipelines. I also do the field and lab work these tools are for, including water treatment at 50 sites a year.
   section_order: [summary, highlights, experience, projects, skills, talks, education, certifications]
   experience_order: [epistemion, uiuc-specialist, uiuc-research, aardsma, isotech]
   featured_projects: [Adversaria ELN]
@@ -161,7 +161,7 @@ resumes:
   label: Fitness
   headline: Personal Trainer & Coach
   max_pages: 1
-  summary: 'I ran Approachable Fitness, my own personal training business, for seven years and coached clients aged 13 to 70+ toward goals “big” or “small.” I trained as a chemist, and I built my own software to plan client workouts. I also compete: purple belt in Brazilian jiu-jitsu and obstacle-course racer.'
+  summary: 'I ran Approachable Fitness, my own personal training business, for seven years and coached about 100 clients aged 13 to 70+ toward goals “big” or “small.” I trained as a chemist, and I built my own software to plan client workouts. I also compete: purple belt in Brazilian jiu-jitsu and obstacle-course racer.'
   section_order: [summary, highlights, experience, athletics, skills, projects, certifications, education]
   experience_order: [approachable, epistemion]
   featured_projects: [Frostfire]
@@ -182,8 +182,8 @@ highlights:
 - value: '8'
   label: papers, manuscripts & talks, from Biochemistry to AI for water
   tracks: [all]
-- value: 43+
-  label: water-treatment sites served in the field
+- value: '50'
+  label: water-treatment sites served each year
   tracks: [water, data]
 - value: 25–50%
   label: less time per site visit with the IWT-DSR app
@@ -212,8 +212,8 @@ highlights:
 - value: '3'
   label: peer-reviewed papers co-authored, plus 1 manuscript in preparation
   tracks: [analytical]
-- value: 43+
-  label: water-treatment sites sampled and tested in the field
+- value: '50'
+  label: water-treatment sites sampled and tested each year
   tracks: [analytical]
 - value: 10+
   label: years in analytical, biochemistry and plasma chemistry work
@@ -246,7 +246,7 @@ highlights:
   label: co-founded Epistemion, an automation and agentic-AI firm
   tracks: [ai, founder]
 - value: '4'
-  label: 'Epistemion apps built: WaterLog DSR in a client pilot, three coming soon'
+  label: 'Epistemion apps built: WaterLog DSR in a pilot, three coming soon'
   tracks: [fullstack]
 - value: 50+ yrs
   label: of water records digitized into one searchable database
@@ -255,7 +255,7 @@ highlights:
   label: running my own personal training business
   tracks: [founder]
 - value: '4'
-  label: apps built, with WaterLog DSR live in a client pilot
+  label: apps built, with WaterLog DSR live in a pilot
   tracks: [founder]
 - value: 50%+
   label: less reporting time with the statewide app I built for field chemists
@@ -295,33 +295,33 @@ experience:
   end: present
   bullets:
   - id: ep-cofounded
-    text: Co-founded an industrial-automation and agentic-AI firm that builds control-system software, dashboards, and custom web and mobile apps for clients nationwide.
+    text: Co-founded an industrial-automation and agentic-AI firm that builds control-system software, dashboards, and custom web and mobile apps.
     tracks: [analytical, plasma, founder]
     rank: {analytical: 1, plasma: 1, founder: 1}
     variants:
-      plasma: Co-founded an industrial-automation and agentic-AI firm that builds control-system software, dashboards and custom apps for clients nationwide.
-      founder: Co-founded a firm that builds control-system software, dashboards, and custom web and mobile apps for clients nationwide.
+      plasma: Co-founded an industrial-automation and agentic-AI firm that builds control-system software, dashboards and custom apps.
+      founder: Co-founded a firm that builds control-system software, dashboards, and custom web and mobile apps.
   - id: ep-apps
-    text: 'Built four apps: WaterLog DSR (field-service platform for water treatment, live in a client pilot), plus Adversaria ELN (lab notebook; early users report 15–25% faster discovery), Cozy Prose (writing) and Frostfire (contrast-therapy tracking), all coming soon.'
+    text: 'Built four apps: WaterLog DSR (field-service platform for water treatment, live in a pilot), plus Adversaria ELN (lab notebook; early users report 15–25% faster discovery), Cozy Prose (writing) and Frostfire (contrast-therapy tracking), all coming soon.'
     tracks: [water, scisoft, data, ai, fullstack, founder, biochem]
     rank: {water: 1, scisoft: 1, data: 1, ai: 2, fullstack: 1, founder: 4, biochem: 1}
     variants:
-      water: Built WaterLog DSR, a field-service platform for water-treatment companies, live in a client pilot.
-      scisoft: Built four apps, including Adversaria ELN (lab notebook, coming soon; early users report 15–25% faster discovery) and WaterLog DSR (water-treatment field service, live in a client pilot).
-      data: Built WaterLog DSR, a field-service platform for water treatment that is live in a client pilot.
-      ai: 'Built four apps: WaterLog DSR, a field-service platform live in a client pilot, plus Adversaria ELN, Cozy Prose and Frostfire, all coming soon.'
-      fullstack: 'Built four apps: WaterLog DSR (Flutter, React, Node.js, PostgreSQL; live in a client pilot), plus Adversaria ELN, Cozy Prose and Frostfire (Flutter, Firebase; all coming soon).'
-      founder: 'Built four apps: WaterLog DSR, live in a client pilot, plus Adversaria ELN, Cozy Prose and Frostfire, all coming soon.'
+      water: Built WaterLog DSR, a field-service platform for water-treatment companies, live in a pilot.
+      scisoft: Built four apps, including Adversaria ELN (lab notebook, coming soon; early users report 15–25% faster discovery) and WaterLog DSR (water-treatment field service, live in a pilot).
+      data: Built WaterLog DSR, a field-service platform for water treatment that is live in a pilot.
+      ai: 'Built four apps: WaterLog DSR, a field-service platform live in a pilot, plus Adversaria ELN, Cozy Prose and Frostfire, all coming soon.'
+      fullstack: 'Built four apps: WaterLog DSR (Flutter, React, Node.js, PostgreSQL; live in a pilot), plus Adversaria ELN, Cozy Prose and Frostfire (Flutter, Firebase; all coming soon).'
+      founder: 'Built four apps: WaterLog DSR, live in a pilot, plus Adversaria ELN, Cozy Prose and Frostfire, all coming soon.'
       biochem: Built Adversaria ELN, an electronic lab notebook for solo researchers and small labs (coming soon). Early users report 15–25% faster discovery.
   - id: ep-ai-systems
     # TODO(Mark): how many agent systems are in production, and what does one of them do?
-    text: Architect production systems with AI built in, including multi-agent architectures, governed build and validation pipelines, and automation tools for research and enterprise clients.
+    text: Architect production systems with AI built in, including multi-agent architectures, governed build and validation pipelines, and automation tools.
     tracks: [scisoft, data, ai, fullstack]
     rank: {scisoft: 3, data: 2, ai: 1, fullstack: 4}
     variants:
       scisoft: Architect production systems with AI built in, including multi-agent architectures and governed build and validation pipelines.
       data: Architect production systems with AI built in, including governed build and validation pipelines.
-      ai: 'Architect production systems with AI built in: multi-agent architectures, governed build and validation pipelines, and automation tools for research and enterprise clients.'
+      ai: 'Architect production systems with AI built in: multi-agent architectures, governed build and validation pipelines, and automation tools.'
       fullstack: Architect production systems with AI built in, including multi-agent architectures and governed build and validation pipelines.
   - id: ep-devops
     # TODO(Mark): how many Mac minis are in the cluster?
@@ -332,12 +332,12 @@ experience:
       ai: 'Run the infrastructure: a distributed Mac mini compute cluster, Git-based CI/CD and local AI compute environments.'
       fullstack: Run Git-based CI/CD, a distributed Mac mini compute cluster and local AI compute environments.
   - id: ep-lead-dev
-    text: Acting lead developer. Set technical direction, architecture and code standards across client and internal products.
+    text: Acting lead developer. Set technical direction, architecture and code standards across its products.
     tracks: [scisoft, plasma, ai, fullstack, founder]
     rank: {scisoft: 2, plasma: 2, ai: 4, fullstack: 2, founder: 5}
     variants:
-      ai: Acting lead developer. Set architecture and code standards across client and internal products.
-      fullstack: Set technical direction, architecture and code standards as acting lead developer, across client and internal products.
+      ai: Acting lead developer. Set architecture and code standards across its products.
+      fullstack: Set technical direction, architecture and code standards as acting lead developer.
   - id: ep-cfo
     text: Acting CFO. Handle financial operations, capital structure and financial modeling.
     tracks: [founder]
@@ -361,17 +361,15 @@ experience:
     bullets:
     - id: iwt-field
       # TODO(Mark): do you have a number for a treatment result, such as chemical, water or energy saved, or fewer out-of-range readings?
-      # TODO(Mark): about how many site visits do you run per year?
-      text: Run field chemistry (sampling, on-site testing and treatment optimization) across 43+ water-treatment sites, including prisons, data centers and IDOT facilities. Hold Illinois DOC security clearance.
+      text: Service 50 sites a year on 120+ visits, including prisons, data centers and IDOT facilities, for sampling, on-site testing and treatment of HVAC water systems. Hold Illinois DOC security clearance.
       tracks: [water, analytical, data, plasma, biochem]
       rank: {water: 1, analytical: 5, data: 3, plasma: 15, biochem: 1}
       variants:
-        water: 'Run field chemistry at 43+ sites, including prisons, data centers and IDOT facilities: sampling, on-site testing and treatment optimization. Hold Illinois DOC security clearance.'
-        data: 'Collect the field data too: sampling, on-site testing and treatment optimization across 43+ sites, including prisons, data centers and IDOT facilities.'
-        plasma: Run sampling, on-site testing and treatment optimization across 43+ water-treatment sites.
-        biochem: Run sampling, on-site testing and treatment optimization across 43+ water-treatment sites.
+        water: 'Service 50 sites a year on 120+ visits: sampling, on-site testing and treatment of HVAC water systems, plus Legionella work at about 10 sites. Hold Illinois DOC security clearance.'
+        data: 'Collect the field data too: sampling, on-site testing and treatment optimization at 50 sites a year.'
+        plasma: Run sampling, on-site testing and treatment optimization at 50 sites a year.
+        biochem: Run sampling, on-site testing and treatment optimization at 50 sites a year.
     - id: iwt-dsr
-      # TODO(Mark): exact number of reports a year, in place of 'several hundred'?
       text: Built and deployed IWT-DSR, a statewide multi-platform app (Flutter/Dart, Python, ML) that six field chemists use for several hundred reports a year. It cut time per site visit 25–50% and reporting time 50%+.
       tracks: [water, scisoft, analytical, data, plasma, ai, fullstack, founder]
       rank: {water: 2, scisoft: 1, analytical: 7, data: 2, plasma: 16, ai: 1, fullstack: 1, founder: 2}
@@ -383,17 +381,16 @@ experience:
         fullstack: Built and deployed IWT-DSR, a statewide multi-platform app (Flutter/Dart, Python, ML) for several hundred reports a year. It cut time per site visit 25–50% and reporting time 50%+.
         founder: Built and deployed IWT-DSR, a statewide reporting app that six field chemists use for several hundred reports a year. It cut time per site visit 25–50% and reporting time 50%+.
     - id: iwt-database
-      # TODO(Mark): how many reports or records are in the database?
       # TODO(Mark): OCR accuracy or error rate, if measured?
-      text: Led the effort to digitize 50+ years of records (1970s to present) from handwritten, Word, Excel and PDF sources into a searchable research database, using AI-powered OCR and Python pipelines.
+      text: Led the effort to digitize 50+ years of records (1970s to present) from handwritten, Word, Excel and PDF sources into a searchable database of 3,500+ records. Python pipelines and AI-powered OCR automated 85% of the 1,000+ source files.
       tracks: [water, scisoft, analytical, data, ai, fullstack, biochem]
       rank: {water: 3, scisoft: 2, analytical: 8, data: 1, ai: 2, fullstack: 2, biochem: 2}
       variants:
-        water: Led the effort to digitize 50+ years of water records into one searchable research database.
-        scisoft: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF records into a searchable research database, using AI-powered OCR and Python pipelines.
-        data: Led the effort to digitize 50+ years of water-treatment records (1970s to present). Python pipelines and AI-powered OCR turn handwritten, Word, Excel and PDF reports into one searchable research database.
-        ai: Led the effort to turn 50+ years of handwritten, Word, Excel and PDF records into a searchable research database, using AI-powered OCR and Python pipelines.
-        fullstack: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF records into a searchable database, using AI-powered OCR and Python pipelines.
+        water: Led the effort to digitize 50+ years of water records into one searchable database of 3,500+ records.
+        scisoft: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF records into a searchable database of 3,500+ records. Python pipelines and AI-powered OCR automated 85% of the 1,000+ source files.
+        data: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF water reports into a searchable database of 3,500+ records. Python pipelines and AI-powered OCR automated 85% of the 1,000+ source files.
+        ai: Led the effort to turn 50+ years of handwritten, Word, Excel and PDF records into a searchable database of 3,500+ records. Python pipelines and AI-powered OCR automated 85% of the 1,000+ source files.
+        fullstack: Led the effort to digitize 50+ years of handwritten, Word, Excel and PDF records into a searchable database of 3,500+ records. Python and AI-powered OCR automated 85% of the 1,000+ source files.
     - id: iwt-fixtures
       text: Built field solutions with mechanical and industrial engineers, including custom sampling tools, sensor mounts, flow-control fixtures and automated data-logging rigs for high-pressure, high-flow systems.
       tracks: [water, scisoft, analytical, plasma]
@@ -465,8 +462,7 @@ experience:
       variants:
         plasma: Helped design a more efficient plasma reactor that raised CO₂-to-CO conversion by 5%. Co-authored the resulting paper in Plasma Chemistry and Plasma Processing (2026).
     - id: pl-reactors
-      # TODO(Mark): how many plasma reactors have you designed and built?
-      text: Designed, built and tested multiple plasma reactors, including geometry, catalyst integration and custom fixtures.
+      text: Designed, built and tested gliding arc, spark discharge and dielectric barrier discharge (DBD) reactors, including geometry, catalyst integration and custom fixtures.
       tracks: [plasma]
       rank: {plasma: 1}
     - id: pl-joule
@@ -522,8 +518,7 @@ experience:
     tracks: [analytical, plasma, biochem]
     rank: {analytical: 3, plasma: 2, biochem: 1}
   - id: rs-chiral
-    # TODO(Mark): what technique and column did the chiral method use, and what resolution did it reach?
-    text: Developed a chiral separation method for lipid enantiomers.
+    text: Developed a semi-preparative HPLC method to separate lipid enantiomers on a chiral column.
     tracks: [scisoft, analytical, plasma, biochem]
     rank: {scisoft: 3, analytical: 2, plasma: 3, biochem: 2}
   - id: rs-python
@@ -538,7 +533,6 @@ experience:
     variants:
       biochem: Managed lab operations, trained students, and ran the lab’s relocation from UIUC to Georgia Tech.
   - id: rs-repair
-    # TODO(Mark): how many instruments did you repair or rebuild, and which makes or models?
     text: Repaired and rebuilt scientific instruments, from HPLC setups to mass spectrometers.
     tracks: [water, scisoft, analytical, plasma, biochem]
     rank: {water: 1, scisoft: 2, analytical: 1, plasma: 1, biochem: 5}
@@ -557,8 +551,7 @@ experience:
   end: 2026-03
   bullets:
   - id: af-founded
-    # TODO(Mark): about how many clients did you coach over the seven years?
-    text: Founded and ran a personal training business centered on each client’s goals, “big” or “small.”
+    text: Founded and ran a personal training business for about 100 clients, centered on each one’s goals, “big” or “small.”
     tracks: [founder, fitness]
     rank: {founder: 1, fitness: 1}
     variants:

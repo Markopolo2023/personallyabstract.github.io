@@ -3,7 +3,7 @@
 # `group: product` = apps I built (shown first under "Apps & products"); `status` shows a badge instead of links.
 
 - title: WaterLog DSR
-  resume_summary: "Field-service platform for commercial water-treatment companies: an offline-first mobile app for techs, web tools for managers and a portal for facility customers. In a client pilot."
+  resume_summary: "Field-service platform for commercial water-treatment companies: an offline-first mobile app for techs, web tools for managers and a portal for facility customers. In a pilot."
   group: product
   org: Epistemion
   summary: Field-service platform for commercial water-treatment companies — an offline-first mobile app for techs, web tools for managers, and an invite-only portal for facility customers. Routes, tests, doses, photos, signatures and Legionella compliance.

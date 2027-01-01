@@ -74,7 +74,7 @@ Kahlil Gibran wrote the line most parents eventually run into: “Your children 
 
 > It is easier to ask whether the machine is our child than to ask what kind of parents we are being.
 
-Children do not become what you tell them to be. They become what you are when you think nobody is taking notes. If AI is our child in any sense, it is that one: raised on all of us at once, on our arguments and our kindness and everything in between.
+I am a father. The thing children teach you fastest is that they do not become what you tell them to be. They become what you are when you think nobody is taking notes. If AI is our child in any sense, it is that one: raised on all of us at once, on our arguments and our kindness and everything in between.
 
 So I don’t think the real question is whether AI is anyone’s baby. It is what it says about us that we want it to be. Maybe it says we are lonely. Maybe it says we finally sense the weight of what we are making, and parenthood is the only word we have that is heavy enough.
 
